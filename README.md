@@ -19,7 +19,7 @@ Money Manager — bu foydalanuvchilarga o'z daromadlari va xarajatlarini kuzatib
 
 * **Backend:** Django 6.0.2
 * **Frontend:** Bootstrap 5, Chart.js, HTML/CSS
-* **Ma'lumotlar bazasi:** SQLite (yoki PostgreSQL)
+* **Ma'lumotlar bazasi:** PostgreSQL
 * **Til:** Python 3.13+
 
 ## 🛠 O'rnatish va ishga tushirish

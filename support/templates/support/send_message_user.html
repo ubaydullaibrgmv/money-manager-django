@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Xabar yuborish" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-7 col-lg-6">
+        <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+            <div class="card-header bg-primary text-white text-center py-4 border-0">
+                <div class="mb-2">
+                    <i class="bi bi-chat-dots-fill fs-1"></i>
+                </div>
+                <h4 class="fw-bold mb-0">{% trans "Adminga xabar yuborish" %}</h4>
+                <p class="small text-white-50 mt-2 mb-0">{% trans "Savol va takliflaringizni yozib qoldiring" %}</p>
+            </div>
+
+            <div class="card-body p-4 p-lg-5">
+                <form method="post" action="{% url 'support:support_chat' %}" id="supportForm">
+                    {% csrf_token %}
+
+                    <div class="mb-4">
+                        <label for="messageText" class="form-label fw-semibold text-secondary">
+                            <i class="bi bi-pencil-square me-1"></i> {% trans "Sizning murojaatingiz" %}
+                        </label>
+                        <textarea name="message" id="messageText" class="form-control border-2 shadow-none focus-ring"
+                                  rows="6" style="border-radius: 15px; resize: none;"
+                                  placeholder="{% trans 'Xabaringizni bu yerga batafsil yozing...' %}" required></textarea>
+                    </div>
+
+                    <div class="d-grid gap-3">
+                        <button type="submit" class="btn btn-primary btn-lg shadow-sm fw-bold py-3" style="border-radius: 12px;">
+                            <i class="bi bi-send-fill me-2"></i> {% trans "Yuborish" %}
+                        </button>
+                        <a href="{% url 'support:support_chat' %}" class="btn btn-link text-decoration-none text-muted">
+                            <i class="bi bi-arrow-left me-1"></i> {% trans "Chatga qaytish" %}
+                        </a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="card-footer bg-light border-0 text-center py-3">
+                <span class="text-muted small">
+                    <i class="bi bi-clock me-1"></i> {% trans "Adminlarimiz tez orada sizga javob berishadi." %}
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Fokus effektini yaxshilash */
+    .form-control:focus {
+        border-color: var(--bs-primary);
+        box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+    }
+
+    /* Dark Mode moslashuvi */
+    [data-bs-theme="dark"] .card-footer { background-color: rgba(255,255,255,0.05) !important; }
+    [data-bs-theme="dark"] .text-secondary { color: #adb5bd !important; }
+</style>
+{% endblock %}

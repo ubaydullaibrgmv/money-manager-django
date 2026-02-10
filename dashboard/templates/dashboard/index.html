@@ -1,0 +1,198 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Dashboard" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-4">
+
+    <div class="row mb-5 justify-content-center">
+        <div class="col-md-10 col-lg-6">
+            <div class="card border-0 shadow-lg rounded-4 overflow-hidden text-center text-white"
+                 style="background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%); border-bottom: 5px solid #4cc9f0 !important;">
+                <div class="card-body p-4 p-md-5">
+                    <p class="text-uppercase small fw-bold opacity-75 mb-2" style="letter-spacing: 2px;">
+                        {% trans "Umumiy Balans" %}
+                    </p>
+                    <h1 class="display-3 fw-bold mb-1">
+                        {{ total_balance|floatformat:2 }}
+                        <span class="fs-3 fw-light opacity-75">{{ main_currency }}</span>
+                    </h1>
+                    <div class="mt-3 py-2 px-4 bg-white bg-opacity-10 d-inline-block rounded-pill small">
+                        <i class="bi bi-info-circle me-2"></i>
+                        {% trans "Barcha hisoblar joriy kurs bo'yicha" %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-4 align-items-center">
+        <div class="col-md-6">
+            <h3 class="fw-bold mb-0">
+                <i class="bi bi-wallet2 text-primary me-2"></i>{% trans "Hamyonlarim" %}
+            </h3>
+            <p class="text-muted small mb-0">{% trans "Moliyaviy holatingizning umumiy ko'rinishi" %}</p>
+        </div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0">
+            <a href="{% url 'transactions:transaction_create' %}" class="btn btn-danger rounded-3 px-4 shadow-sm me-2">
+                <i class="bi bi-plus-circle me-1"></i> {% trans "Operatsiya" %}
+            </a>
+            <a href="{% url 'wallets:list' %}" class="btn btn-success rounded-3 px-4 shadow-sm">
+                <i class="bi bi-plus-lg me-1"></i> {% trans "Yangi hamyon" %}
+            </a>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        {% for wallet in wallets %}
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4 border-start border-primary border-5">
+                <div class="d-flex justify-content-between align-items-start mb-4">
+                    <h6 class="text-uppercase fw-bold text-muted mb-0 small" style="letter-spacing: 1px;">{{ wallet.name }}</h6>
+                    <div class="dropdown">
+                        <button class="btn btn-link text-muted p-0" data-bs-toggle="dropdown">
+                            <i class="bi bi-three-dots-vertical fs-5"></i>
+                        </button>
+                    </div>
+                </div>
+                <h2 class="fw-bold text-primary mb-1">{{ wallet.balance|floatformat:2 }}</h2>
+                <p class="text-muted small mb-0">{{ wallet.currency }} • {% trans "Joriy balans" %}</p>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center py-5 bg-light rounded-4">
+            <i class="bi bi-wallet2 display-1 text-muted opacity-25"></i>
+            <p class="text-muted mt-3">{% trans "Hamyonlar topilmadi." %}</p>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold mb-4">{% trans "Xarajatlar (Kategoriya)" %}</h5>
+                <div style="height: 300px;">
+                    <canvas id="myDoughnutChart"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold mb-4">{% trans "Kirimlar (Oylik)" %}</h5>
+                <div style="height: 300px;">
+                    <canvas id="myBarChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-header bg-white py-3 border-0 d-flex justify-content-between align-items-center">
+            <h5 class="mb-0 fw-bold"><i class="bi bi-clock-history me-2 text-primary"></i>{% trans "Oxirgi tranzaksiyalar" %}</h5>
+            <a href="{% url 'transactions:transaction_list' %}" class="btn btn-sm btn-outline-primary rounded-pill">{% trans "Barchasini ko'rish" %}</a>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="bg-light">
+                    <tr>
+                        <th class="ps-4 text-muted small">{% trans "SANA" %}</th>
+                        <th class="text-muted small">{% trans "KATEGORIYA" %}</th>
+                        <th class="text-muted small">{% trans "HAMYON" %}</th>
+                        <th class="text-muted small">{% trans "SUMMA" %}</th>
+                        <th class="text-muted small text-end pe-4">{% trans "AMALLAR" %}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for tx in transactions %}
+                    <tr>
+                        <td class="ps-4">{{ tx.date|date:"d.m.Y" }}</td>
+                        <td>
+                            <span class="badge bg-secondary bg-opacity-10 text-secondary border px-2 py-1">
+                                {{ tx.category.name_uz }}
+                            </span>
+                        </td>
+                        <td>{{ tx.wallet.name }}</td>
+                        <td>
+                            <span class="fw-bold {% if tx.type == 'income' %}text-success{% else %}text-danger{% endif %}">
+                                {% if tx.type == 'income' %}+{% else %}-{% endif %} {{ tx.amount }}
+                            </span>
+                        </td>
+                        <td class="text-end pe-4">
+                            <a href="{% url 'transactions:transaction_update' tx.pk %}" class="btn btn-sm btn-light"><i class="bi bi-pencil"></i></a>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="5" class="text-center py-4 text-muted">{% trans "Tranzaksiyalar mavjud emas." %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    Chart.defaults.font.family = "'Inter', sans-serif";
+    Chart.defaults.color = '#888';
+
+// --- 1. Doughnut Chart ---
+    const chartElement = document.getElementById('myDoughnutChart');
+    if (chartElement) {
+        const ctx1 = chartElement.getContext('2d');
+        const expLabels = {{ expense_labels|safe }};
+        const expValues = {{ expense_values|safe }};
+
+        console.log("Labels from Django:", expLabels);
+
+        new Chart(ctx1, {
+            type: 'doughnut',
+            data: {
+                labels: expLabels.length > 0 ? expLabels : ['Ma\'lumot yo\'q'],
+                datasets: [{
+                    data: expValues.length > 0 ? expValues : [0],
+                    backgroundColor: ['#4361ee', '#3f37c9', '#4cc9f0', '#4895ef', '#e74a3b', '#f6c23e'],
+                    borderWidth: 2,
+                    borderColor: 'transparent'
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom', labels: { usePointStyle: true } }
+                },
+                cutout: '75%'
+            }
+        });
+    }
+
+    // --- 2. Bar Chart ---
+    const rawStats = {{ monthly_stats|safe }};
+    let incomeData = new Array(12).fill(0);
+    let expenseData = new Array(12).fill(0);
+
+    rawStats.forEach(stat => {
+        const monthIndex = stat.month - 1;
+        if (stat.type === 'income') incomeData[monthIndex] = parseFloat(stat.total);
+        else if (stat.type === 'expense') expenseData[monthIndex] = parseFloat(stat.total);
+    });
+
+    const ctx2 = document.getElementById('myBarChart').getContext('2d');
+    new Chart(ctx2, {
+        type: 'bar',
+        data: {
+            labels: ['{% trans "Yan" %}', '{% trans "Feb" %}', '{% trans "Mar" %}', '{% trans "Apr" %}', '{% trans "May" %}', '{% trans "Iyun" %}', '{% trans "Iyul" %}', '{% trans "Avg" %}', '{% trans "Sen" %}', '{% trans "Okt" %}', '{% trans "Noy" %}', '{% trans "Dek" %}'],
+            datasets: [
+                { label: '{% trans "Kirim" %}', data: incomeData, backgroundColor: '#1cc88a', borderRadius: 5, barThickness: 12 },
+                { label: '{% trans "Chiqim" %}', data: expenseData, backgroundColor: '#e74a3b', borderRadius: 5, barThickness: 12 }
+            ]
+        },
+        options: {
+            maintainAspectRatio: false,
+            scales: { y: { beginAtZero: true }, x: { grid: { display: false } } }
+        }
+    });
+</script>
+{% endblock %}

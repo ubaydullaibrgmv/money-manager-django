@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block content %}
+<div class="container">
+    <h4 class="fw-bold mb-4">
+        <i class="bi bi-currency-exchange me-2 text-primary"></i>
+        {% trans "Valyuta kurslari va monitoring" %}
+    </h4>
+
+    <div class="row g-4">
+        {% for curr in currencies %}
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 rounded-4 p-4 h-100 border-top border-primary border-4">
+
+                <div class="text-center mb-3">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill fs-6">
+                        {{ curr.from_currency }} <i class="bi bi-arrow-left-right mx-1"></i> {{ curr.to_currency }}
+                    </span>
+                </div>
+
+                <form method="post" class="mb-4">
+                    {% csrf_token %}
+                    <input type="hidden" name="rate_id" value="{{ curr.id }}">
+                    <div class="input-group mb-2">
+                        <input type="number" step="any" name="new_rate"
+                               class="form-control py-2 shadow-none border-primary-subtle fw-bold"
+                               placeholder="{% trans 'Yangi kurs' %}" required>
+                        <button type="submit" name="update_rate" class="btn btn-primary px-3">
+                            {% trans "Yangilash" %}
+                        </button>
+                    </div>
+                </form>
+
+                <div class="mt-auto">
+                    <div class="p-3 bg-success-subtle rounded-3 border border-success-subtle">
+                        <div class="small text-success fw-bold mb-1">
+                            <i class="bi bi-info-circle-fill me-1"></i> {% trans "Hozirgi o'rnatilgan kurs" %}:
+                        </div>
+                        <div class="fs-5 fw-bold text-dark">
+                            1 {{ curr.from_currency }} = {{ curr.rate|floatformat:6 }} {{ curr.to_currency }}
+                        </div>
+                        <div class="text-muted" style="font-size: 0.7rem;">
+                            <i class="bi bi-calendar-check me-1"></i> {{ curr.updated_at|date:"d.m.Y, H:i" }}
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center py-5">
+            <p class="text-muted">{% trans "Valyutalar topilmadi" %}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

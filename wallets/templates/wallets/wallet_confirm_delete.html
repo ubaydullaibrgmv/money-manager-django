@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Hamyonni o'chirish" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center" style="min-height: 70vh;">
+    <div class="col-md-6 col-lg-5">
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden animate__animated animate__fadeIn">
+            <div class="bg-danger py-2"></div>
+
+            <div class="card-body p-4 p-md-5 text-center">
+                <div class="mb-4">
+                    <div class="display-1 text-danger opacity-25">
+                        <i class="bi bi-trash3-fill"></i>
+                    </div>
+                </div>
+
+                <h3 class="fw-bold text-dark dark-text-white mb-3">{% trans "Hamyonni o'chirish" %}</h3>
+                <p class="text-muted">
+                    {% trans "Siz tanlagan hamyonni butunlay o'chirib tashlamoqchisiz. Ushbu amalni ortga qaytarib bo'lmaydi." %}
+                </p>
+
+                <div class="card bg-danger bg-opacity-10 border-danger border-opacity-25 rounded-3 mb-4">
+                    <div class="card-body py-3">
+                        <h5 class="fw-bold text-danger mb-1">{{ object.name }}</h5>
+                        <p class="small text-danger mb-0">
+                            <i class="bi bi-info-circle-fill me-1"></i>
+                            {% trans "Diqqat: Ushbu hamyonga tegishli barcha tranzaksiyalar va hisobotlar ham o'chib ketadi." %}
+                        </p>
+                    </div>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="d-grid gap-3">
+                        <button type="submit" class="btn btn-danger btn-lg fw-bold shadow-sm py-3 rounded-3">
+                            <i class="bi bi-exclamation-octagon me-2"></i> {% trans "Tasdiqlayman, o'chirilsin" %}
+                        </button>
+                        <a href="{% url 'wallets:list' %}" class="btn btn-light btn-lg fw-medium py-3 rounded-3 border">
+                            {% trans "Yo'q, bekor qilish" %}
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <p class="small text-muted fst-italic">
+                {% trans "Maslahat: Agar hamyondan foydalanmoqchi bo'lmasangiz, uni shunchaki nomini o'zgartirishingiz ham mumkin." %}
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Dark mode uchun matn rangini moslashtirish */
+    [data-bs-theme="dark"] .dark-text-white { color: #fff !important; }
+
+    /* Tugma hover effekti */
+    .btn-danger:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4) !important;
+        transition: all 0.3s ease;
+    }
+</style>
+{% endblock %}

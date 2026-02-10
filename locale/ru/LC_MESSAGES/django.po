@@ -1,0 +1,1788 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-09 23:00+0500\n"
+"PO-Revision-Date: 2026-02-09 23:30+0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# --- Kategoriyalar ---
+msgid "Kategoriya"
+msgstr "Категория"
+
+msgid "Yangi kategoriya yaratish"
+msgstr "Создать новую категорию"
+
+msgid "Barcha maydonlarni to'ldirishingizni so'raymiz"
+msgstr "Просим заполнить все поля"
+
+msgid "Nomi (O'zbekcha)"
+msgstr "Название (Узбекский)"
+
+msgid "Nomi (Inglizcha)"
+msgstr "Название (Английский)"
+
+msgid "Nomi (Ruscha)"
+msgstr "Название (Русский)"
+
+msgid "Turi"
+msgstr "Тип"
+
+msgid "Saqlash"
+msgstr "Сохранить"
+
+msgid "Orqaga qaytish"
+msgstr "Вернуться назад"
+
+msgid "Kategoriyani o'chirish"
+msgstr "Удалить категорию"
+
+msgid "O'chirishni tasdiqlang"
+msgstr "Подтвердите удаление"
+
+msgid "Haqiqatan ham ushbu kategoriyani o'chirmoqchimisiz?"
+msgstr "Вы действительно хотите удалить эту категорию?"
+
+msgid "Kategoriya nomi"
+msgstr "Название категории"
+
+msgid "Ha, o'chirilsin"
+msgstr "Да, удалить"
+
+msgid "Bekor qilish"
+msgstr "Отмена"
+
+msgid "Diqqat: Ushbu amalni qaytarib bo'lmaydi."
+msgstr "Внимание: Это действие нельзя отменить."
+
+msgid "Kategoriyalar"
+msgstr "Категории"
+
+msgid "Yangi kategoriya"
+msgstr "Новая категория"
+
+msgid "Daromadlar (Income)"
+msgstr "Доходы (Income)"
+
+msgid "Tahrirlash"
+msgstr "Редактировать"
+
+msgid "Ochirish"
+msgstr "Удалить"
+
+msgid "Hali daromad kategoriyalari mavjud emas."
+msgstr "Категории доходов пока не созданы."
+
+msgid "Xarajatlar (Expense)"
+msgstr "Расходы (Expense)"
+
+msgid "Hali xarajat kategoriyalari mavjud emas."
+msgstr "Категории расходов пока не созданы."
+
+msgid "Kategoriyani tahrirlash"
+msgstr "Редактировать категорию"
+
+msgid "Tahrirlanmoqda"
+msgstr "Редактируется"
+
+msgid "Yangilash"
+msgstr "Обновить"
+
+# --- Sozlamalar va Dashboard ---
+msgid "Ozbekcha"
+msgstr "Узбекский"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Dashboard"
+msgstr "Панель управления"
+
+msgid "Umumiy Balans"
+msgstr "Общий баланс"
+
+msgid "Barcha hisoblar joriy kurs bo'yicha"
+msgstr "Все счета по текущему курсу"
+
+msgid "Hamyonlarim"
+msgstr "Мои кошельки"
+
+msgid "Moliyaviy holatingizning umumiy ko'rinishi"
+msgstr "Общий обзор вашего финансового состояния"
+
+msgid "Operatsiya"
+msgstr "Операция"
+
+msgid "Yangi hamyon"
+msgstr "Новый кошелек"
+
+msgid "Joriy balans"
+msgstr "Текущий баланс"
+
+msgid "Hamyonlar topilmadi."
+msgstr "Кошельки не найдены."
+
+msgid "Xarajatlar (Kategoriya)"
+msgstr "Расходы (по категориям)"
+
+msgid "Kirimlar (Oylik)"
+msgstr "Доходы (ежемесячно)"
+
+msgid "Oxirgi tranzaksiyalar"
+msgstr "Последние транзакции"
+
+msgid "Barchasini ko'rish"
+msgstr "Посмотреть все"
+
+msgid "SANA"
+msgstr "ДАТА"
+
+msgid "KATEGORIYA"
+msgstr "КАТЕГОРИЯ"
+
+msgid "HAMYON"
+msgstr "КОШЕЛЕК"
+
+msgid "SUMMA"
+msgstr "СУММА"
+
+msgid "AMALLAR"
+msgstr "ДЕЙСТВИЯ"
+
+msgid "Tranzaksiyalar mavjud emas."
+msgstr "Транзакции отсутствуют."
+
+# --- Oylar ---
+msgid "Yan"
+msgstr "Янв"
+msgid "Feb"
+msgstr "Фев"
+msgid "Mar"
+msgstr "Мар"
+msgid "Apr"
+msgstr "Апр"
+msgid "May"
+msgstr "Май"
+msgid "Iyun"
+msgstr "Июнь"
+msgid "Iyul"
+msgstr "Июль"
+msgid "Avg"
+msgstr "Авг"
+msgid "Sen"
+msgstr "Сент"
+msgid "Okt"
+msgstr "Окт"
+msgid "Noy"
+msgstr "Нояб"
+msgid "Dek"
+msgstr "Дек"
+
+msgid "Kirim"
+msgstr "Приход"
+msgid "Chiqim"
+msgstr "Расход"
+
+# --- Support ---
+msgid "Support Chat"
+msgstr "Чат поддержки"
+
+msgid "Suhbatlar"
+msgstr "Беседы"
+
+msgid "bilan chat"
+msgstr "чат с"
+
+msgid "Hali xabarlar yo'q. Suhbatni boshlang."
+msgstr "Сообщений пока нет. Начните общение."
+
+msgid "Javob yozing..."
+msgstr "Напишите ответ..."
+
+msgid "Online"
+msgstr "В сети"
+
+msgid "Suhbat hali boshlanmagan"
+msgstr "Беседа еще не начата"
+
+msgid "Xabar yozing..."
+msgstr "Напишите сообщение..."
+
+msgid "Xabarlar"
+msgstr "Сообщения"
+
+msgid "Kelgan xabarlar"
+msgstr "Входящие сообщения"
+
+#, python-format
+msgid "%(count)s ta suhbat"
+msgid_plural "%(count)s ta suhbatlar"
+msgstr[0] "%(count)s беседа"
+msgstr[1] "%(count)s беседы"
+msgstr[2] "%(count)s бесед"
+
+msgid "Foydalanuvchini qidirish..."
+msgstr "Поиск пользователя..."
+
+msgid "So'nggi faollik"
+msgstr "Последняя активность"
+
+msgid "oldin"
+msgstr "назад"
+
+msgid "yangi"
+msgstr "новое"
+
+msgid "O'qilgan"
+msgstr "Прочитано"
+
+msgid "Hozircha hech qanday xabar yo'q."
+msgstr "Пока сообщений нет."
+
+msgid "Mijozlar yozganida barcha suhbatlar shu yerda ko'rinadi."
+msgstr "Здесь будут видны все беседы, когда клиенты напишут."
+
+msgid "Xabar yuborish"
+msgstr "Отправить сообщение"
+
+msgid "Adminga xabar yuborish"
+msgstr "Отправить сообщение админу"
+
+msgid "Savol va takliflaringizni yozib qoldiring"
+msgstr "Оставьте свои вопросы и предложения"
+
+msgid "Sizning murojaatingiz"
+msgstr "Ваше обращение"
+
+msgid "Xabaringizni bu yerga batafsil yozing..."
+msgstr "Напишите ваше сообщение здесь подробно..."
+
+msgid "Yuborish"
+msgstr "Отправить"
+
+msgid "Chatga qaytish"
+msgstr "Вернуться в чат"
+
+msgid "Adminlarimiz tez orada sizga javob berishadi."
+msgstr "Наши админы скоро вам ответят."
+
+msgid "Yordam markazi"
+msgstr "Центр помощи"
+
+msgid "Savollaringiz bormi? Bizga yozing!"
+msgstr "Есть вопросы? Напишите нам!"
+
+msgid "Sizning suhbatingiz himoyalangan"
+msgstr "Ваш чат защищен"
+
+# --- Admin Panel ---
+msgid "Qo'shish"
+msgstr "Добавить"
+
+msgid "Nomi"
+msgstr "Название"
+
+msgid "Amal"
+msgstr "Действие"
+
+msgid "Kirim (+)"
+msgstr "Доход (+)"
+
+msgid "Chiqim (-)"
+msgstr "Расход (-)"
+
+msgid "Valyuta kurslari va monitoring"
+msgstr "Курсы валют и мониторинг"
+
+msgid "Yangi kurs"
+msgstr "Новый курс"
+
+msgid "Hozirgi o'rnatilgan kurs"
+msgstr "Текущий установленный курс"
+
+msgid "Valyutalar topilmadi"
+msgstr "Валюты не найдены"
+
+msgid "Mijozlar va Chat"
+msgstr "Клиенты и Чат"
+
+msgid "SMS Xabarlar"
+msgstr "SMS Сообщения"
+
+msgid "Xabarlar mavjud emas"
+msgstr "Сообщения отсутствуют"
+
+msgid "Tizim foydalanuvchilari"
+msgstr "Пользователи системы"
+
+msgid "Telefon raqam"
+msgstr "Номер телефона"
+
+msgid "Ism"
+msgstr "Имя"
+
+msgid "Foydalanuvchini ochirishga ishonchingiz komilmi?"
+msgstr "Вы уверены, что хотите удалить пользователя?"
+
+msgid "O'chirish"
+msgstr "Удалить"
+
+# --- Base ---
+msgid "Mijozlar & Chat"
+msgstr "Клиенты и Чат"
+
+msgid "Valyuta kursi"
+msgstr "Курс валют"
+
+msgid "Hamyonlar"
+msgstr "Кошельки"
+
+msgid "Tranzaksiyalar"
+msgstr "Транзакции"
+
+msgid "O'tkazmalar"
+msgstr "Переводы"
+
+msgid "Yordam"
+msgstr "Помощь"
+
+msgid "Rejimni ozgartirish"
+msgstr "Сменить режим"
+
+msgid "Profil"
+msgstr "Профиль"
+
+msgid "Sozlamalar"
+msgstr "Настройки"
+
+msgid "Chiqish"
+msgstr "Выход"
+
+msgid "Kirish"
+msgstr "Вход"
+
+# --- Valyuta va Tranzaksiya ---
+msgid "Valyuta kurslari"
+msgstr "Курсы валют"
+
+msgid "Kurs o'rnatish"
+msgstr "Установить курс"
+
+msgid "Qaysi valyutadan"
+msgstr "Из какой валюты"
+
+msgid "Qaysi valyutaga"
+msgstr "В какую валюту"
+
+msgid "Kurs qiymati"
+msgstr "Значение курса"
+
+msgid "Mavjud kurslar"
+msgstr "Доступные курсы"
+
+msgid "Yo'nalish"
+msgstr "Направление"
+
+msgid "Kurs"
+msgstr "Курс"
+
+msgid "Yangilandi"
+msgstr "Обновлено"
+
+msgid "Kurslar hali o'rnatilmagan"
+msgstr "Курсы еще не установлены"
+
+msgid "Tranzaksiyani o'chirish"
+msgstr "Удалить транзакцию"
+
+msgid ""
+"Ushbu amalni ortga qaytarib bo'lmaydi. Tranzaksiya o'chirilsa, hamyon "
+"balansi avtomatik ravishda qayta hisoblanadi."
+msgstr ""
+"Это действие невозможно отменить. Если транзакция будет удалена, "
+"баланс кошелька будет пересчитан автоматически."
+
+msgid "Summa"
+msgstr "Сумма"
+
+msgid "Sana"
+msgstr "Дата"
+
+msgid "Tasdiqlayman, o'chirilsin"
+msgstr "Подтверждаю, удалить"
+
+msgid ""
+"Maslahat: Agar xatolik bo'lsa, o'chirish o'rniga tahrirlashdan "
+"foydalanishingiz mumkin."
+msgstr ""
+"Совет: Если есть ошибка, вы можете использовать редактирование вместо удаления."
+
+msgid "O'zgarishlarni saqlash"
+msgstr "Сохранить изменения"
+
+msgid "Bekor qilish va qaytish"
+msgstr "Отмена и возврат"
+
+msgid "Barcha ma'lumotlar xavfsiz saqlanadi"
+msgstr "Все данные надежно защищены"
+
+msgid "Barcha tranzaksiyalar"
+msgstr "Все транзакции"
+
+msgid "Kirim va chiqim operatsiyalari tarixi"
+msgstr "История приходов и расходов"
+
+msgid "Yangi operatsiya"
+msgstr "Новая операция"
+
+msgid "Hamyon"
+msgstr "Кошелек"
+
+msgid "Barcha hamyonlar"
+msgstr "Все кошельки"
+
+msgid "Dan"
+msgstr "С"
+
+msgid "Gacha"
+msgstr "По"
+
+msgid "Filtrlash"
+msgstr "Фильтровать"
+
+msgid "Tozalash"
+msgstr "Очистить"
+
+msgid "Amallar"
+msgstr "Действия"
+
+msgid "KIRIM"
+msgstr "ПРИХОД"
+
+msgid "CHIQIM"
+msgstr "РАСХОД"
+
+msgid "Ushbu muddat uchun hech qanday tranzaksiya topilmadi"
+msgstr "Транзакций за этот период не найдено"
+
+msgid "O'tkazma qilish"
+msgstr "Сделать перевод"
+
+msgid "Qaysi hamyondan"
+msgstr "С какого кошелька"
+
+msgid "Tanlang"
+msgstr "Выберите"
+
+msgid "Qaysi hamyonga"
+msgstr "На какой кошелек"
+
+msgid "O'tkazma summasi"
+msgstr "Сумма перевода"
+
+msgid "Qabul qilinadi:"
+msgstr "Будет получено:"
+
+msgid "O'tkazmani yuborish"
+msgstr "Отправить перевод"
+
+msgid "O'tkazmalar tarixi"
+msgstr "История переводов"
+
+msgid "Hali o'tkazmalar yo'q"
+msgstr "Переводов пока нет"
+
+# --- Foydalanuvchilar ---
+msgid "Foydalanuvchilar boshqaruvi"
+msgstr "Управление пользователями"
+
+msgid "Foydalanuvchilar"
+msgstr "Пользователи"
+
+msgid "ta foydalanuvchi"
+msgstr "пользователей"
+
+msgid "Ism yoki telefon orqali qidirish..."
+msgstr "Поиск по имени или телефону..."
+
+msgid "Foydalanuvchi"
+msgstr "Пользователь"
+
+msgid "Telefon raqami"
+msgstr "Номер телефона"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Admin"
+msgstr "Админ"
+
+msgid "Mijoz"
+msgstr "Клиент"
+
+msgid "Ushbu foydalanuvchini ochirishni tasdiqlaysizmi?"
+msgstr "Вы подтверждаете удаление этого пользователя?"
+
+msgid "Foydalanuvchilar topilmadi"
+msgstr "Пользователи не найдены"
+
+msgid "Xush kelibsiz"
+msgstr "Добро пожаловать"
+
+msgid "Davom etish uchun tizimga kiring"
+msgstr "Войдите в систему для продолжения"
+
+msgid "Akkountingiz yo'qmi?"
+msgstr "Нет аккаунта?"
+
+msgid "Ro'yxatdan o'ting"
+msgstr "Зарегистрируйтесь"
+
+msgid "Xavfsiz ulanish"
+msgstr "Безопасное соединение"
+
+msgid "Ro'yxatdan o'tish"
+msgstr "Регистрация"
+
+msgid "O'z moliyaviy nazoratingizni bugun boshlang"
+msgstr "Начните контролировать свои финансы сегодня"
+
+msgid "Hisob yaratish"
+msgstr "Создать аккаунт"
+
+msgid "Akkountingiz bormi?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Tizimga kiring"
+msgstr "Войти"
+
+msgid "Ro'yxatdan o'tish orqali siz bizning foydalanish shartlarimizga rozilik bildirasiz."
+msgstr "Регистрируясь, вы соглашаетесь с условиями использования."
+
+msgid "Profil sozlamalari"
+msgstr "Настройки профиля"
+
+msgid "Shaxsiy hisob-kitob va interfeys sozlamalari"
+msgstr "Настройки личных расчетов и интерфейса"
+
+msgid "Asosiy valyuta"
+msgstr "Основная валюта"
+
+msgid "Dashboarddagi barcha balanslar avtomatik tarzda shu valyutaga o'giriladi."
+msgstr "Все балансы на панели управления будут автоматически пересчитаны в этой валюте."
+
+# --- Django Tizim Xabarlari va Validatorlar ---
+msgid "Messages"
+msgstr "Сообщения"
+
+msgid "Site Maps"
+msgstr "Карты сайта"
+
+msgid "Static Files"
+msgstr "Статические файлы"
+
+msgid "Syndication"
+msgstr "Синдикация"
+
+msgid "That page number is not an integer"
+msgstr "Номер страницы не является целым числом"
+
+msgid "That page number is less than 1"
+msgstr "Номер страницы меньше 1"
+
+msgid "That page contains no results"
+msgstr "На этой странице нет результатов"
+
+msgid "Enter a valid value."
+msgstr "Введите корректное значение."
+
+msgid "Enter a valid domain name."
+msgstr "Введите корректное доменное имя."
+
+msgid "Enter a valid URL."
+msgstr "Введите корректный URL."
+
+msgid "Enter a valid integer."
+msgstr "Введите целое число."
+
+msgid "Enter a valid email address."
+msgstr "Введите корректный адрес электронной почты."
+
+msgid "Enter a valid slug consisting of letters, numbers, underscores or hyphens."
+msgstr "Введите корректный слаг (буквы, цифры, знаки подчеркивания или дефисы)."
+
+msgid "Enter a valid slug consisting of Unicode letters, numbers, underscores, or hyphens."
+msgstr "Введите корректный Unicode-слаг."
+
+#, python-format
+msgid "Enter a valid %(protocol)s address."
+msgstr "Введите корректный %(protocol)s адрес."
+
+msgid "IPv4"
+msgstr "IPv4"
+
+msgid "IPv6"
+msgstr "IPv6"
+
+msgid "IPv4 or IPv6"
+msgstr "IPv4 или IPv6"
+
+msgid "Enter only digits separated by commas."
+msgstr "Введите только цифры, разделенные запятыми."
+
+#, python-format
+msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
+msgstr "Убедитесь, что это значение равно %(limit_value)s (сейчас %(show_value)s)."
+
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Убедитесь, что это значение меньше или равно %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Убедитесь, что это значение больше или равно %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Убедитесь, что это значение кратно шагу %(limit_value)s."
+
+#, python-format
+msgid "Ensure this value has at least %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at least %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Убедитесь, что значение содержит не менее %(limit_value)d символа (сейчас %(show_value)d)."
+msgstr[1] "Убедитесь, что значение содержит не менее %(limit_value)d символов (сейчас %(show_value)d)."
+msgstr[2] "Убедитесь, что значение содержит не менее %(limit_value)d символов (сейчас %(show_value)d)."
+
+#, python-format
+msgid "Ensure this value has at most %(limit_value)d character (it has %(show_value)d)."
+msgid_plural "Ensure this value has at most %(limit_value)d characters (it has %(show_value)d)."
+msgstr[0] "Убедитесь, что значение содержит не более %(limit_value)d символа (сейчас %(show_value)d)."
+msgstr[1] "Убедитесь, что значение содержит не более %(limit_value)d символов (сейчас %(show_value)d)."
+msgstr[2] "Убедитесь, что значение содержит не более %(limit_value)d символов (сейчас %(show_value)d)."
+
+msgid "Enter a number."
+msgstr "Введите число."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "Убедитесь, что всего не более %(max)s цифры."
+msgstr[1] "Убедитесь, что всего не более %(max)s цифр."
+msgstr[2] "Убедитесь, что всего не более %(max)s цифр."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "Убедитесь, что после запятой не более %(max)s знака."
+msgstr[1] "Убедитесь, что после запятой не более %(max)s знаков."
+msgstr[2] "Убедитесь, что после запятой не более %(max)s знаков."
+
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural "Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "Убедитесь, что до запятой не более %(max)s цифры."
+msgstr[1] "Убедитесь, что до запятой не более %(max)s цифр."
+msgstr[2] "Убедитесь, что до запятой не более %(max)s цифр."
+
+#, python-format
+msgid "File extension %(extension)s is not allowed. Allowed extensions are: %(allowed_extensions)s."
+msgstr "Расширение файла %(extension)s не разрешено. Разрешены: %(allowed_extensions)s."
+
+msgid "Null characters are not allowed."
+msgstr "Пустые символы не разрешены."
+
+msgid "and"
+msgstr "и"
+
+#: .\venv\Lib\site-packages\django\db\models\base.py:1635
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s с таким %(field_labels)s уже существует."
+
+#: .\venv\Lib\site-packages\django\db\models\constraints.py:20
+#, python-format
+msgid "Constraint %(name)s is violated."
+msgstr "Нарушено ограничение %(name)s."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:134
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "Значение %(value)r не является допустимым выбором."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:135
+msgid "This field cannot be null."
+msgstr "Это поле не может быть null."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:136
+msgid "This field cannot be blank."
+msgstr "Это поле не может быть пустым."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:137
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s с таким %(field_label)s уже существует."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:141
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr ""
+"%(field_label)s должно быть уникальным для %(date_field_label)s %(lookup_type)s."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:180
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr "Поле типа: %(field_type)s"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1161
+#, python-format
+msgid "%(value)s value must be either True or False."
+msgstr "Значение %(value)s должно быть либо True, либо False."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1162
+#, python-format
+msgid "%(value)s value must be either True, False, or None."
+msgstr "Значение %(value)s должно быть либо True, False, либо None."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1164
+msgid "Boolean (Either True or False)"
+msgstr "Логическое (либо True, либо False)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1214
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr "Строка (до %(max_length)s)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1216
+msgid "String (unlimited)"
+msgstr "Строка (неограниченная)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1325
+msgid "Comma-separated integers"
+msgstr "Целые числа, разделенные запятыми"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1426
+#, python-format
+msgid ""
+"%(value)s value has an invalid date format. It must be in YYYY-MM-DD format."
+msgstr ""
+"Значение %(value)s имеет неверный формат даты. Оно должно быть в формате YYYY-MM-DD."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1430
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1565
+#, python-format
+msgid ""
+"%(value)s value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr ""
+"Значение %(value)s имеет правильный формат (YYYY-MM-DD), но это недопустимая дата."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1434
+msgid "Date (without time)"
+msgstr "Дата (без времени)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1561
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in YYYY-MM-DD "
+"HH:MM[:ss[.uuuuuu]][TZ] format."
+msgstr ""
+"Значение %(value)s имеет неверный формат. Формат: YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ]."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1569
+#, python-format
+msgid ""
+"%(value)s value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ]) "
+"but it is an invalid date/time."
+msgstr ""
+"Значение %(value)s имеет правильный формат, но это недопустимая дата/время."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1574
+msgid "Date (with time)"
+msgstr "Дата (со временем)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1701
+#, python-format
+msgid "%(value)s value must be a decimal number."
+msgstr "Значение %(value)s должно быть десятичным числом."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1703
+msgid "Decimal number"
+msgstr "Десятичное число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1864
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in [DD] "
+"[[HH:]MM:]ss[.uuuuuu] format."
+msgstr ""
+"Значение %(value)s имеет неверный формат. Формат: [DD] [[HH:]MM:]ss[.uuuuuu]."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1868
+msgid "Duration"
+msgstr "Длительность"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1920
+msgid "Email address"
+msgstr "Электронный адрес"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1945
+msgid "File path"
+msgstr "Путь к файлу"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2023
+#, python-format
+msgid "%(value)s value must be a float."
+msgstr "Значение %(value)s должно быть числом с плавающей запятой."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2025
+msgid "Floating point number"
+msgstr "Число с плавающей запятой"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2065
+#, python-format
+msgid "%(value)s value must be an integer."
+msgstr "Значение %(value)s должно быть целым числом."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2067
+msgid "Integer"
+msgstr "Целое число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2163
+msgid "Big (8 byte) integer"
+msgstr "Большое целое число (8 байт)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2180
+msgid "Small integer"
+msgstr "Малое целое число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2188
+msgid "IPv4 address"
+msgstr "IPv4 адрес"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2219
+msgid "IP address"
+msgstr "IP адрес"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2310
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2311
+#, python-format
+msgid "%(value)s value must be either None, True or False."
+msgstr "Значение %(value)s должно быть либо None, True, либо False."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2313
+msgid "Boolean (Either True, False or None)"
+msgstr "Логическое (True, False или None)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2364
+msgid "Positive big integer"
+msgstr "Положительное большое целое число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2379
+msgid "Positive integer"
+msgstr "Положительное целое число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2394
+msgid "Positive small integer"
+msgstr "Положительное малое целое число"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2410
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr "Слаг (до %(max_length)s)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2446
+msgid "Text"
+msgstr "Текст"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2526
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr ""
+"Значение %(value)s имеет неверный формат. Формат: HH:MM[:ss[.uuuuuu]]."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2530
+#, python-format
+msgid ""
+"%(value)s value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr ""
+"Значение %(value)s имеет правильный формат (HH:MM[:ss[.uuuuuu]]), но время недопустимо."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2534
+msgid "Time"
+msgstr "Время"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2642
+msgid "URL"
+msgstr "URL"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2666
+msgid "Raw binary data"
+msgstr "Двоичные данные"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2731
+#, python-format
+msgid "%(value)s is not a valid UUID."
+msgstr "%(value)s не является допустимым UUID."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2733
+msgid "Universally unique identifier"
+msgstr "Универсальный уникальный идентификатор"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:244
+msgid "File"
+msgstr "Файл"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:420
+msgid "Image"
+msgstr "Изображение"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:24
+msgid "A JSON object"
+msgstr "Объект JSON"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:26
+msgid "Value must be valid JSON."
+msgstr "Значение должно быть корректным JSON."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:978
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r is not a valid choice."
+msgstr "Экземпляр %(model)s с %(field)s %(value)r не является допустимым выбором."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:981
+msgid "Foreign Key (type determined by related field)"
+msgstr "Внешний ключ (тип определяется связанным полем)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1275
+msgid "One-to-one relationship"
+msgstr "Связь один-к-одному"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1332
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr "Связь %(from)s-%(to)s"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1334
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr "Связи %(from)s-%(to)s"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1382
+msgid "Many-to-many relationship"
+msgstr "Связь многие-ко-многим"
+
+#: .\venv\Lib\site-packages\django\forms\boundfield.py:188
+msgid ":?.!"
+msgstr ":?.!"
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:92
+msgid "This field is required."
+msgstr "Это поле обязательно для заполнения."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:314
+msgid "Enter a whole number."
+msgstr "Введите целое число."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:485
+#: .\venv\Lib\site-packages\django\forms\fields.py:1251
+msgid "Enter a valid date."
+msgstr "Введите корректную дату."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:508
+#: .\venv\Lib\site-packages\django\forms\fields.py:1252
+msgid "Enter a valid time."
+msgstr "Введите корректное время."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:535
+msgid "Enter a valid date/time."
+msgstr "Введите корректную дату/время."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:569
+msgid "Enter a valid duration."
+msgstr "Введите корректную длительность."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:570
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr "Количество дней должно быть между {min_days} и {max_days}."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:639
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Файл не был отправлен. Проверьте тип кодировки в форме."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:640
+msgid "No file was submitted."
+msgstr "Файл не был отправлен."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:641
+msgid "The submitted file is empty."
+msgstr "Отправленный файл пуст."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:643
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "Имя файла должно содержать не более %(max)d символа (сейчас %(length)d)."
+msgstr[1] "Имя файла должно содержать не более %(max)d символов (сейчас %(length)d)."
+msgstr[2] "Имя файла должно содержать не более %(max)d символов (сейчас %(length)d)."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:648
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "Пожалуйста, либо отправьте файл, либо выберите очистку, но не оба сразу."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:716
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr ""
+"Загрузите корректное изображение. Файл, который вы загрузили, не является изображением или поврежден."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:872
+#: .\venv\Lib\site-packages\django\forms\fields.py:959
+#: .\venv\Lib\site-packages\django\forms\models.py:1621
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "Выберите корректный вариант. %(value)s нет в списке доступных."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:961
+#: .\venv\Lib\site-packages\django\forms\fields.py:1080
+#: .\venv\Lib\site-packages\django\forms\models.py:1619
+msgid "Enter a list of values."
+msgstr "Введите список значений."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1081
+msgid "Enter a complete value."
+msgstr "Введите полное значение."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1323
+msgid "Enter a valid UUID."
+msgstr "Введите корректный UUID."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1353
+msgid "Enter a valid JSON."
+msgstr "Введите корректный JSON."
+
+#: .\venv\Lib\site-packages\django\forms\forms.py:97
+msgid ":"
+msgstr ":"
+
+#: .\venv\Lib\site-packages\django\forms\forms.py:239
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr "(Скрытое поле %(name)s) %(error)s"
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:61
+#, python-format
+msgid ""
+"ManagementForm data is missing or has been tampered with. Missing fields: "
+"%(field_names)s. You may need to file a bug report if the issue persists."
+msgstr ""
+"Данные ManagementForm отсутствуют или повреждены. Отсутствующие поля: %(field_names)s."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:65
+#, python-format
+msgid "Please submit at most %(num)d form."
+msgid_plural "Please submit at most %(num)d forms."
+msgstr[0] "Пожалуйста, отправьте не более %(num)d формы."
+msgstr[1] "Пожалуйста, отправьте не более %(num)d форм."
+msgstr[2] "Пожалуйста, отправьте не более %(num)d форм."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:70
+#, python-format
+msgid "Please submit at least %(num)d form."
+msgid_plural "Please submit at least %(num)d forms."
+msgstr[0] "Пожалуйста, отправьте как минимум %(num)d форму."
+msgstr[1] "Пожалуйста, отправьте как минимум %(num)d формы."
+msgstr[2] "Пожалуйста, отправьте как минимум %(num)d форм."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:484
+#: .\venv\Lib\site-packages\django\forms\formsets.py:491
+msgid "Order"
+msgstr "Порядок"
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:499
+msgid "Delete"
+msgstr "Удалить"
+
+#: .\venv\Lib\site-packages\django\forms\models.py:925
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr "Пожалуйста, исправьте дублирующиеся данные для %(field)s."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:930
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr "Пожалуйста, исправьте дублирующиеся данные для %(field)s, которое должно быть уникальным."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:937
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr "Пожалуйста, исправьте дублирующиеся данные для %(field_name)s."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:946
+msgid "Please correct the duplicate values below."
+msgstr "Пожалуйста, исправьте дублирующиеся значения ниже."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1383
+msgid "The inline value did not match the parent instance."
+msgstr "Значение inline не соответствует родительскому экземпляру."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1474
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "Выберите корректный вариант. Этот вариант отсутствует в списке доступных."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1623
+#, python-format
+msgid "%(pk)s is not a valid value."
+msgstr "%(pk)s не является допустимым значением."
+
+#: .\venv\Lib\site-packages\django\forms\utils.py:229
+#, python-format
+msgid ""
+"%(datetime)s couldnt be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr "%(datetime)s не может быть интерпретировано в часовом поясе %(current_timezone)s."
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:528
+msgid "Clear"
+msgstr "Очистить"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:529
+msgid "Currently"
+msgstr "Сейчас"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:530
+msgid "Change"
+msgstr "Изменить"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:869
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:870
+msgid "Yes"
+msgstr "Да"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:871
+msgid "No"
+msgstr "Нет"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:34
+msgctxt "Task"
+msgid "Ready"
+msgstr "Готово"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:36
+msgctxt "Task"
+msgid "Running"
+msgstr "Запущено"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:38
+msgctxt "Task"
+msgid "Failed"
+msgstr "Ошибка"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:40
+msgctxt "Task"
+msgid "Successful"
+msgstr "Успешно"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:878
+msgid "yes,no,maybe"
+msgstr "да,нет,возможно"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:908
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:925
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] "%(size)d байт"
+msgstr[1] "%(size)d байта"
+msgstr[2] "%(size)d байт"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:927
+#, python-format
+msgid "%s KB"
+msgstr "%s КБ"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:929
+#, python-format
+msgid "%s MB"
+msgstr "%s МБ"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:931
+#, python-format
+msgid "%s GB"
+msgstr "%s ГБ"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:933
+#, python-format
+msgid "%s TB"
+msgstr "%s ТБ"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:935
+#, python-format
+msgid "%s PB"
+msgstr "%s ПБ"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:74
+msgid "p.m."
+msgstr "п.п."
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:75
+msgid "a.m."
+msgstr "д.п."
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:80
+msgid "PM"
+msgstr "PM"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:81
+msgid "AM"
+msgstr "AM"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:153
+msgid "midnight"
+msgstr "полночь"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:155
+msgid "noon"
+msgstr "полдень"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:7
+msgid "Monday"
+msgstr "Понедельник"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:8
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:9
+msgid "Wednesday"
+msgstr "Среда"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Thursday"
+msgstr "Четверг"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:11
+msgid "Friday"
+msgstr "Пятница"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:12
+msgid "Saturday"
+msgstr "Суббота"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:13
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:16
+msgid "Mon"
+msgstr "Пн"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:17
+msgid "Tue"
+msgstr "Вт"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:18
+msgid "Wed"
+msgstr "Ср"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "Thu"
+msgstr "Чт"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "Fri"
+msgstr "Пт"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:21
+msgid "Sat"
+msgstr "Сб"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:22
+msgid "Sun"
+msgstr "Вс"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:25
+msgid "January"
+msgstr "Январь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:26
+msgid "February"
+msgstr "Февраль"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:27
+msgid "March"
+msgstr "Март"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:28
+msgid "April"
+msgstr "Апрель"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:30
+msgid "June"
+msgstr "Июнь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:31
+msgid "July"
+msgstr "Июль"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:32
+msgid "August"
+msgstr "Август"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:33
+msgid "September"
+msgstr "Сентябрь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:34
+msgid "October"
+msgstr "Октябрь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:35
+msgid "November"
+msgstr "Ноябрь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:36
+msgid "December"
+msgstr "Декабрь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:39
+msgid "jan"
+msgstr "янв"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:40
+msgid "feb"
+msgstr "фев"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:41
+msgid "mar"
+msgstr "мар"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:42
+msgid "apr"
+msgstr "апр"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:43
+msgid "may"
+msgstr "май"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:44
+msgid "jun"
+msgstr "июн"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:45
+msgid "jul"
+msgstr "июл"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:46
+msgid "aug"
+msgstr "авг"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:47
+msgid "sep"
+msgstr "сен"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:48
+msgid "oct"
+msgstr "окт"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:49
+msgid "nov"
+msgstr "ноя"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:50
+msgid "dec"
+msgstr "дек"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:53
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "Янв."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:54
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "Фев."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:55
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "Март"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:56
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "Апрель"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:57
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "Май"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:58
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "Июнь"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:59
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "Июль"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:60
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "Авг."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:61
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "Сент."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:62
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "Окт."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:63
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "Нояб."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:64
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "Дек."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:67
+msgctxt "alt. month"
+msgid "January"
+msgstr "Января"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:68
+msgctxt "alt. month"
+msgid "February"
+msgstr "Февраля"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:69
+msgctxt "alt. month"
+msgid "March"
+msgstr "Марта"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:70
+msgctxt "alt. month"
+msgid "April"
+msgstr "Апреля"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:71
+msgctxt "alt. month"
+msgid "May"
+msgstr "Мая"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:72
+msgctxt "alt. month"
+msgid "June"
+msgstr "Июня"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:73
+msgctxt "alt. month"
+msgid "July"
+msgstr "Июля"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:74
+msgctxt "alt. month"
+msgid "August"
+msgstr "Августа"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:75
+msgctxt "alt. month"
+msgid "September"
+msgstr "Сентября"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:76
+msgctxt "alt. month"
+msgid "October"
+msgstr "Октября"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:77
+msgctxt "alt. month"
+msgid "November"
+msgstr "Ноября"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:78
+msgctxt "alt. month"
+msgid "December"
+msgstr "Декабря"
+
+#: .\venv\Lib\site-packages\django\utils\ipv6.py:20
+msgid "This is not a valid IPv6 address."
+msgstr "Это не является корректным IPv6 адресом."
+
+#: .\venv\Lib\site-packages\django\utils\text.py:76
+#, python-format
+msgctxt "String to return when truncating text"
+msgid "%(truncated_text)s"
+msgstr "%(truncated_text)s..."
+
+#: .\venv\Lib\site-packages\django\utils\text.py:288
+msgid "or"
+msgstr "или"
+
+#: .\venv\Lib\site-packages\django\utils\text.py:307
+#: .\venv\Lib\site-packages\django\utils\timesince.py:135
+msgid ", "
+msgstr ", "
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:8
+#, python-format
+msgid "%(num)d year"
+msgid_plural "%(num)d years"
+msgstr[0] "%(num)d год"
+msgstr[1] "%(num)d года"
+msgstr[2] "%(num)d лет"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:9
+#, python-format
+msgid "%(num)d month"
+msgid_plural "%(num)d months"
+msgstr[0] "%(num)d месяц"
+msgstr[1] "%(num)d месяца"
+msgstr[2] "%(num)d месяцев"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:10
+#, python-format
+msgid "%(num)d week"
+msgid_plural "%(num)d weeks"
+msgstr[0] "%(num)d неделя"
+msgstr[1] "%(num)d недели"
+msgstr[2] "%(num)d недель"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:11
+#, python-format
+msgid "%(num)d day"
+msgid_plural "%(num)d days"
+msgstr[0] "%(num)d день"
+msgstr[1] "%(num)d дня"
+msgstr[2] "%(num)d дней"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:12
+#, python-format
+msgid "%(num)d hour"
+msgid_plural "%(num)d hours"
+msgstr[0] "%(num)d час"
+msgstr[1] "%(num)d часа"
+msgstr[2] "%(num)d часов"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:13
+#, python-format
+msgid "%(num)d minute"
+msgid_plural "%(num)d minutes"
+msgstr[0] "%(num)d минута"
+msgstr[1] "%(num)d минуты"
+msgstr[2] "%(num)d минут"
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:29
+msgid "Forbidden"
+msgstr "Запрещено"
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:30
+msgid "CSRF verification failed. Request aborted."
+msgstr "Ошибка проверки CSRF. Запрос прерван."
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:34
+msgid ""
+"You are seeing this message because this HTTPS site requires a Referer "
+"header to be sent by your web browser, but none was sent. This header is "
+"required for security reasons, to ensure that your browser is not being "
+"hijacked by third parties."
+msgstr ""
+"Вы видите это сообщение, потому что этот сайт (HTTPS) требует заголовка Referer."
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:40
+msgid ""
+"If you have configured your browser to disable Referer headers, please re-"
+"enable them, at least for this site, or for HTTPS connections, or for same-"
+"origin requests."
+msgstr "Если вы отключили заголовки Referer, пожалуйста, включите их."
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:66
+msgid "More information is available with DEBUG=True."
+msgstr "Дополнительная информация доступна при DEBUG=True."
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:44
+msgid "No year specified"
+msgstr "Год не указан"
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:64
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:115
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:214
+msgid "Date out of range"
+msgstr "Дата вне диапазона"
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:94
+msgid "No month specified"
+msgstr "Месяц не указан"
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:147
+msgid "No day specified"
+msgstr "День не указан"
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:194
+msgid "No week specified"
+msgstr "Неделя не указана"
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:353
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:384
+#, python-format
+msgid "No %(verbose_name_plural)s available"
+msgstr "%(verbose_name_plural)s недоступны"
+
+#: .\venv\Lib\site-packages\django\views\generic\detail.py:56
+#, python-format
+msgid "No %(verbose_name)s found matching the query"
+msgstr "%(verbose_name)s не найдены"
+
+#: .\venv\Lib\site-packages\django\views\static.py:49
+msgid "Directory indexes are not allowed here."
+msgstr "Индексация каталогов здесь запрещена."
+
+#: .\venv\Lib\site-packages\django\views\static.py:51
+#, python-format
+msgid "%(path)s does not exist"
+msgstr "%(path)s не существует"
+
+#: .\venv\Lib\site-packages\django\views\static.py:68
+#: .\venv\Lib\site-packages\django\views\templates\directory_index.html:8
+#: .\venv\Lib\site-packages\django\views\templates\directory_index.html:11
+#, python-format
+msgid "Index of %(directory)s"
+msgstr "Содержимое директории %(directory)s"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:7
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:204
+msgid "The install worked successfully! Congratulations!"
+msgstr "Установка прошла успешно! Поздравляем!"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:206
+#, python-format
+msgid ""
+"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
+msgstr ""
+"Просмотреть <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">заметки к выпуску</a> для Django %(version)s"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:208
+#, python-format
+msgid ""
+"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
+"%(version)s/ref/settings/#debug\" target=\"_blank\" "
+"rel=\"noopener\">DEBUG=True</a> is in your settings file and you have not "
+"configured any URLs."
+msgstr ""
+"Вы видите эту страницу, потому что в вашем файле настроек указано <a href=\"https://docs.djangoproject.com/en/%(version)s/ref/settings/#debug\" target=\"_blank\" rel=\"noopener\">DEBUG=True</a>, и вы еще не настроили ни одного URL-адреса."
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:217
+msgid "Django Documentation"
+msgstr "Документация Django"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:218
+msgid "Topics, references, &amp; how-tos"
+msgstr "Темы, справочники и руководства"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:226
+msgid "Tutorial: A Polling App"
+msgstr "Обучающий пример: Приложение для опросов"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:227
+msgid "Get started with Django"
+msgstr "Начните работу с Django"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:235
+msgid "Django Community"
+msgstr "Сообщество Django"
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:236
+msgid "Connect, get help, or contribute"
+msgstr "Общайтесь, получайте помощь или вносите свой вклад"
+
+# --- Wallets App (Hamyonlar ilovasi) ---
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:4
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:19
+msgid "Hamyonni o'chirish"
+msgstr "Удаление кошелька"
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:21
+msgid ""
+"Siz tanlagan hamyonni butunlay o'chirib tashlamoqchisiz. Ushbu amalni ortga "
+"qaytarib bo'lmaydi."
+msgstr ""
+"Вы собираетесь полностью удалить выбранный кошелек. Это действие нельзя отменить."
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:29
+msgid ""
+"Diqqat: Ushbu hamyonga tegishli barcha tranzaksiyalar va hisobotlar ham "
+"o'chib ketadi."
+msgstr ""
+"Внимание: все транзакции и отчеты, относящиеся к этому кошельку, также будут удалены."
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:41
+msgid "Yo'q, bekor qilish"
+msgstr "Нет, отменить"
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:50
+msgid ""
+"Maslahat: Agar hamyondan foydalanmoqchi bo'lmasangiz, uni shunchaki nomini "
+"o'zgartirishingiz ham mumkin."
+msgstr ""
+"Совет: Если вы не хотите использовать кошелек, вы можете просто изменить его название."
+
+#: .\wallets\templates\wallets\wallet_form.html:5
+#: .\wallets\templates\wallets\wallet_form.html:15
+msgid "Hamyonni tahrirlash"
+msgstr "Редактирование кошелька"
+
+#: .\wallets\templates\wallets\wallet_form.html:17
+msgid "Yangi hamyon yaratish"
+msgstr "Создание нового кошелька"
+
+#: .\wallets\templates\wallets\wallet_form.html:78
+msgid ""
+"Hamyon yaratganingizdan so'ng, unga tranzaksiyalar va o'tkazmalar "
+"biriktirishingiz mumkin."
+msgstr ""
+"После создания кошелька вы сможете привязывать к нему транзакции и переводы."
+
+#: .\wallets\templates\wallets\wallet_list.html:4
+msgid "Hamyonlar va Statistika"
+msgstr "Кошельки и статистика"
+
+#: .\wallets\templates\wallets\wallet_list.html:15
+msgid "Hamyonlardagi jami mablag'"
+msgstr "Общая сумма в кошельках"
+
+#: .\wallets\templates\wallets\wallet_list.html:23
+msgid "Barcha hisoblar joriy kurs bo'yicha hisoblandi"
+msgstr "Все счета рассчитаны по текущему курсу"
+
+#: .\wallets\templates\wallets\wallet_list.html:83
+msgid "Hamyonlar mavjud emas."
+msgstr "Кошельки отсутствуют."

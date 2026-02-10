@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Valyuta kurslari" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="card-header bg-dark text-white py-3 border-0">
+                    <h5 class="mb-0 fw-bold">
+                        <i class="bi bi-currency-exchange me-2"></i>{% trans "Kurs o'rnatish" %}
+                    </h5>
+                </div>
+                <div class="card-body p-4">
+                    <form method="post" class="needs-validation">
+                        {% csrf_token %}
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-muted text-uppercase">{% trans "Qaysi valyutadan" %}</label>
+                            <input type="text" name="from_currency" class="form-control form-control-lg bg-light border-0 shadow-none"
+                                   placeholder="USD" required style="border-radius: 12px;">
+                        </div>
+
+                        <div class="mb-3 text-center">
+                            <i class="bi bi-arrow-down fs-4 text-primary"></i>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-muted text-uppercase">{% trans "Qaysi valyutaga" %}</label>
+                            <input type="text" name="to_currency" class="form-control form-control-lg bg-light border-0 shadow-none"
+                                   placeholder="UZS" required style="border-radius: 12px;">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label small fw-bold text-muted text-uppercase">{% trans "Kurs qiymati" %}</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-0"><i class="bi bi-hash"></i></span>
+                                <input type="number" step="any" name="rate" class="form-control form-control-lg bg-light border-0 shadow-none"
+                                       placeholder="0.0001" required style="border-radius: 0 12px 12px 0;">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold shadow-sm" style="border-radius: 12px;">
+                            <i class="bi bi-check2-circle me-1"></i> {% trans "Saqlash" %}
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header bg-white dark-bg-card py-3 border-0">
+                    <h5 class="mb-0 fw-bold text-dark dark-text-white">
+                        <i class="bi bi-list-task me-2 text-primary"></i>{% trans "Mavjud kurslar" %}
+                    </h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="bg-light dark-bg-subtle">
+                                <tr>
+                                    <th class="ps-4 border-0 text-muted small text-uppercase">{% trans "Yo'nalish" %}</th>
+                                    <th class="border-0 text-muted small text-uppercase">{% trans "Kurs" %}</th>
+                                    <th class="pe-4 border-0 text-muted small text-uppercase text-end">{% trans "Yangilandi" %}</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for r in rates %}
+                                <tr>
+                                    <td class="ps-4 py-3">
+                                        <div class="d-flex align-items-center">
+                                            <span class="fw-bold text-primary">{{ r.from_currency }}</span>
+                                            <i class="bi bi-arrow-right mx-2 text-muted"></i>
+                                            <span class="fw-bold text-dark dark-text-white">{{ r.to_currency }}</span>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <code class="fs-5 fw-bold text-success">{{ r.rate }}</code>
+                                    </td>
+                                    <td class="pe-4 text-end">
+                                        <span class="badge bg-light text-dark border fw-normal">
+                                            <i class="bi bi-clock me-1"></i>{{ r.updated_at|date:"H:i" }}
+                                        </span>
+                                    </td>
+                                </tr>
+                                {% empty %}
+                                <tr>
+                                    <td colspan="3" class="text-center py-5">
+                                        <i class="bi bi-currency-exchange fs-1 text-muted opacity-25 d-block mb-2"></i>
+                                        <span class="text-muted">{% trans "Kurslar hali o'rnatilmagan" %}</span>
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    [data-bs-theme="dark"] .dark-bg-card { background-color: #1e1e1e !important; }
+    [data-bs-theme="dark"] .dark-bg-subtle { background-color: #252525 !important; }
+    [data-bs-theme="dark"] .dark-text-white { color: #f8f9fa !important; }
+</style>
+{% endblock %}

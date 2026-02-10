@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Tranzaksiyani o'chirish" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card border-0 shadow-lg mt-5 overflow-hidden rounded-4">
+            <div class="bg-danger py-2"></div>
+
+            <div class="card-body text-center p-4 p-md-5">
+                <div class="mb-4">
+                    <div class="display-1 text-danger animate__animated animate__headShake">
+                        <i class="bi bi-exclamation-octagon-fill"></i>
+                    </div>
+                </div>
+
+                <h3 class="fw-bold text-dark dark-text-white mb-3">{% trans "Tranzaksiyani o'chirish" %}</h3>
+                <p class="text-muted mb-4">
+                    {% trans "Ushbu amalni ortga qaytarib bo'lmaydi. Tranzaksiya o'chirilsa, hamyon balansi avtomatik ravishda qayta hisoblanadi." %}
+                </p>
+
+                <div class="bg-light dark-bg-subtle rounded-3 p-3 mb-4 border border-dashed">
+                    <div class="row g-2">
+                        <div class="col-6 text-start small text-muted">{% trans "Kategoriya" %}:</div>
+                        {# 'object' yoki 'transaction' ekanini tekshiramiz #}
+                        <div class="col-6 text-end fw-bold">
+                            {% if object.category %}{{ object.category.name }}{% else %}General{% endif %}
+                        </div>
+
+                        <div class="col-6 text-start small text-muted">{% trans "Summa" %}:</div>
+                        <div class="col-6 text-end fw-bold text-danger">
+                            {{ object.amount }} {{ object.wallet.currency }}
+                        </div>
+
+                        <div class="col-6 text-start small text-muted">{% trans "Sana" %}:</div>
+                        <div class="col-6 text-end small">{{ object.date|date:"d.m.Y" }}</div>
+                    </div>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-danger btn-lg fw-bold shadow-sm">
+                            <i class="bi bi-trash3 me-2"></i> {% trans "Tasdiqlayman, o'chirilsin" %}
+                        </button>
+                        <a href="{% url 'transactions:transaction_list' %}" class="btn btn-outline-secondary">
+                            {% trans "Bekor qilish" %}
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <p class="small text-muted">
+                <i class="bi bi-info-circle me-1"></i>
+                {% trans "Maslahat: Agar xatolik bo'lsa, o'chirish o'rniga tahrirlashdan foydalanishingiz mumkin." %}
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    [data-bs-theme="dark"] .dark-text-white { color: #f8f9fa !important; }
+    [data-bs-theme="dark"] .dark-bg-subtle { background-color: #252525 !important; }
+    .border-dashed { border-style: dashed !important; border-color: #dee2e6 !important; }
+</style>
+{% endblock %}

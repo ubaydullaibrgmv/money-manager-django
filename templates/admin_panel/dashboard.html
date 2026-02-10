@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container-fluid py-4 bg-light min-vh-100">
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header bg-white py-3 fw-bold text-primary">
+                    <i class="bi bi-chat-left-text me-2"></i>Suhbatlar (SMS)
+                </div>
+                <div class="list-group list-group-flush" style="max-height: 500px; overflow-y: auto;">
+                    {% for chat in conversations %}
+                    <a href="{% url 'support:admin_chat_detail' chat.id %}" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center p-3">
+                        <div>
+                            <div class="fw-bold">{{ chat.user.phone_number }}</div>
+                            <small class="text-muted">Oxirgi faollik: {{ chat.updated_at|date:"H:i" }}</small>
+                        </div>
+                        {% if chat.unread_count > 0 %}
+                            <span class="badge bg-danger rounded-pill">{{ chat.unread_count }}</span>
+                        {% endif %}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+
+            <div class="card shadow-sm border-0 rounded-4 mb-4">
+                <div class="card-header bg-white py-3 fw-bold">Userlar ro'yxati va O'chirish</div>
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr class="bg-light">
+                                <th class="ps-3">Telefon raqam</th>
+                                <th>Ism</th>
+                                <th class="text-end pe-3">Amal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for u in users %}
+                            <tr>
+                                <td class="ps-3 fw-bold">{{ u.phone_number }}</td>
+                                <td>{{ u.get_full_name|default:"-" }}</td>
+                                <td class="text-end pe-3">
+                                    <a href="{% url 'users:delete' u.pk %}" class="btn btn-sm btn-outline-danger" onclick="return confirm('Foydalanuvchini oʻchirishni tasdiqlaysizmi?')">O'chirish</a>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 rounded-4 h-100">
+                        <div class="card-header bg-white py-3 fw-bold">Kategoriyalar</div>
+                        <div class="card-body">
+                            <form method="post" class="mb-3 d-flex gap-1">
+                                {% csrf_token %}
+                                <input type="text" name="name_uz" class="form-control form-control-sm" placeholder="Nomi" required>
+                                <select name="type" class="form-select form-select-sm">
+                                    <option value="income">Kirim</option>
+                                    <option value="expense">Chiqim</option>
+                                </select>
+                                <button name="add_category" class="btn btn-sm btn-success">+</button>
+                            </form>
+                            <div class="overflow-auto" style="max-height: 200px;">
+                                {% for cat in categories %}
+                                <div class="d-flex justify-content-between align-items-center border-bottom py-2">
+                                    <small>{{ cat.name_uz }} ({{ cat.type }})</small>
+                                    <form method="post">{% csrf_token %}<input type="hidden" name="cat_id" value="{{ cat.id }}"><button name="delete_category" class="btn btn-sm text-danger border-0">×</button></form>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 rounded-4 h-100">
+                        <div class="card-header bg-white py-3 fw-bold">Valyuta kursi Update</div>
+                        <div class="card-body">
+                            {% for curr in currencies %}
+                            <form method="post" class="mb-3 p-2 bg-light rounded shadow-sm">
+                                {% csrf_token %}
+                                <input type="hidden" name="rate_id" value="{{ curr.id }}">
+                                <div class="d-flex justify-content-between mb-1 small">
+                                    <span>{{ curr.from_currency }} ➔ {{ curr.to_currency }}</span>
+                                </div>
+                                <div class="input-group input-group-sm">
+                                    <input type="number" step="0.01" name="new_rate" class="form-control" value="{{ curr.rate }}">
+                                    <button name="update_rate" class="btn btn-primary">Ok</button>
+                                </div>
+                            </form>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

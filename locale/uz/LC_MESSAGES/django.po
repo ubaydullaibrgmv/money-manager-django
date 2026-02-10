@@ -1,0 +1,1786 @@
+#: .\categories\templates\categories\category_create.html:4
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:26
+#: .\transactions\templates\transactions\transaction_list.html:65
+msgid "Kategoriya"
+msgstr "Kategoriya"
+
+#: .\categories\templates\categories\category_create.html:13
+#: .\templates\admin_panel\categories.html:53
+msgid "Yangi kategoriya yaratish"
+msgstr "Yangi kategoriya yaratish"
+
+#: .\categories\templates\categories\category_create.html:14
+msgid "Barcha maydonlarni to'ldirishingizni so'raymiz"
+msgstr "Barcha maydonlarni to'ldirishingizni so'raymiz"
+
+#: .\categories\templates\categories\category_create.html:22
+msgid "Nomi (O'zbekcha)"
+msgstr "Nomi (O'zbekcha)"
+
+#: .\categories\templates\categories\category_create.html:32
+msgid "Nomi (Inglizcha)"
+msgstr "Nomi (Inglizcha)"
+
+#: .\categories\templates\categories\category_create.html:42
+msgid "Nomi (Ruscha)"
+msgstr "Nomi (Ruscha)"
+
+#: .\categories\templates\categories\category_create.html:52
+#: .\templates\admin_panel\categories.html:18
+#: .\templates\admin_panel\categories.html:60
+#: .\transactions\templates\transactions\transaction_list.html:67
+msgid "Turi"
+msgstr "Turi"
+
+#: .\categories\templates\categories\category_create.html:62
+#: .\templates\admin_panel\categories.html:67
+#: .\templates\categories\category_form.html:35
+#: .\transactions\templates\transactions\currency_rates.html:46
+#: .\wallets\templates\wallets\wallet_form.html:69
+#: .\wallets\templates\wallets\wallet_list.html:117
+#: .\wallets\templates\wallets\wallet_list.html:137
+msgid "Saqlash"
+msgstr "Saqlash"
+
+#: .\categories\templates\categories\category_create.html:65
+msgid "Orqaga qaytish"
+msgstr "Orqaga qaytish"
+
+#: .\categories\templates\categories\category_delete.html:4
+msgid "Kategoriyani o'chirish"
+msgstr "Kategoriyani o'chirish"
+
+#: .\categories\templates\categories\category_delete.html:15
+msgid "O'chirishni tasdiqlang"
+msgstr "O'chirishni tasdiqlang"
+
+#: .\categories\templates\categories\category_delete.html:16
+msgid "Haqiqatan ham ushbu kategoriyani o'chirmoqchimisiz?"
+msgstr "Haqiqatan ham ushbu kategoriyani o'chirmoqchimisiz?"
+
+#: .\categories\templates\categories\category_delete.html:19
+#: .\templates\admin_panel\categories.html:57
+msgid "Kategoriya nomi"
+msgstr "Kategoriya nomi"
+
+#: .\categories\templates\categories\category_delete.html:27
+msgid "Ha, o'chirilsin"
+msgstr "Ha, o'chirilsin"
+
+#: .\categories\templates\categories\category_delete.html:30
+#: .\categories\templates\categories\category_update.html:50
+#: .\templates\categories\category_form.html:33
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:49
+#: .\users\templates\users\settings.html:44
+#: .\wallets\templates\wallets\wallet_form.html:64
+msgid "Bekor qilish"
+msgstr "Bekor qilish"
+
+#: .\categories\templates\categories\category_delete.html:39
+msgid "Diqqat: Ushbu amalni qaytarib bo'lmaydi."
+msgstr "Diqqat: Ushbu amalni qaytarib bo'lmaydi."
+
+#: .\categories\templates\categories\category_list.html:4
+#: .\categories\templates\categories\category_list.html:9
+#: .\templates\admin_panel\categories.html:8 .\templates\base.html:77
+msgid "Kategoriyalar"
+msgstr "Kategoriyalar"
+
+#: .\categories\templates\categories\category_list.html:12
+#: .\templates\categories\category_form.html:14
+msgid "Yangi kategoriya"
+msgstr "Yangi kategoriya"
+
+#: .\categories\templates\categories\category_list.html:21
+msgid "Daromadlar (Income)"
+msgstr "Daromadlar"
+
+#: .\categories\templates\categories\category_list.html:31
+#: .\categories\templates\categories\category_list.html:66
+#: .\wallets\templates\wallets\wallet_list.html:65
+msgid "Tahrirlash"
+msgstr "Tahrirlash"
+
+#: .\categories\templates\categories\category_list.html:35
+#: .\categories\templates\categories\category_list.html:70
+msgid "Ochirish"
+msgstr "O'chirish"
+
+#: .\categories\templates\categories\category_list.html:44
+msgid "Hali daromad kategoriyalari mavjud emas."
+msgstr "Hali daromad kategoriyalari mavjud emas."
+
+#: .\categories\templates\categories\category_list.html:56
+msgid "Xarajatlar (Expense)"
+msgstr "Xarajatlar"
+
+#: .\categories\templates\categories\category_list.html:79
+msgid "Hali xarajat kategoriyalari mavjud emas."
+msgstr "Hali xarajat kategoriyalari mavjud emas."
+
+#: .\categories\templates\categories\category_update.html:4
+#: .\categories\templates\categories\category_update.html:12
+#: .\templates\categories\category_form.html:12
+msgid "Kategoriyani tahrirlash"
+msgstr "Kategoriyani tahrirlash"
+
+#: .\categories\templates\categories\category_update.html:22
+msgid "Tahrirlanmoqda"
+msgstr "Tahrirlanmoqda"
+
+#: .\categories\templates\categories\category_update.html:47
+#: .\templates\admin_panel\currency.html:30
+msgid "Yangilash"
+msgstr "Yangilash"
+
+#: .\config\settings.py:122
+msgid "Ozbekcha"
+msgstr "O'zbekcha"
+
+#: .\config\settings.py:123
+msgid ""
+msgstr "Ruscha"
+
+#: .\config\settings.py:124
+msgid "English"
+msgstr "Inglizcha"
+
+#: .\dashboard\templates\dashboard\index.html:4
+msgid "Dashboard"
+msgstr "Boshqaruv paneli"
+
+#: .\dashboard\templates\dashboard\index.html:15
+msgid "Umumiy Balans"
+msgstr "Umumiy balans"
+
+#: .\dashboard\templates\dashboard\index.html:23
+msgid "Barcha hisoblar joriy kurs bo'yicha"
+msgstr "Barcha hisoblar joriy kurs bo'yicha"
+
+#: .\dashboard\templates\dashboard\index.html:33
+#: .\wallets\templates\wallets\wallet_list.html:33
+msgid "Hamyonlarim"
+msgstr "Hamyonlarim"
+
+#: .\dashboard\templates\dashboard\index.html:35
+#: .\wallets\templates\wallets\wallet_list.html:35
+msgid "Moliyaviy holatingizning umumiy ko'rinishi"
+msgstr "Moliyaviy holatingizning umumiy ko'rinishi"
+
+#: .\dashboard\templates\dashboard\index.html:39
+#: .\wallets\templates\wallets\wallet_list.html:39
+msgid "Operatsiya"
+msgstr "Operatsiya"
+
+#: .\dashboard\templates\dashboard\index.html:42
+#: .\wallets\templates\wallets\wallet_form.html:5
+#: .\wallets\templates\wallets\wallet_list.html:42
+#: .\wallets\templates\wallets\wallet_list.html:110
+msgid "Yangi hamyon"
+msgstr "Yangi hamyon"
+
+#: .\dashboard\templates\dashboard\index.html:60
+#: .\wallets\templates\wallets\wallet_list.html:75
+msgid "Joriy balans"
+msgstr "Joriy balans"
+
+#: .\dashboard\templates\dashboard\index.html:66
+msgid "Hamyonlar topilmadi."
+msgstr "Hamyonlar topilmadi."
+
+#: .\dashboard\templates\dashboard\index.html:74
+#: .\wallets\templates\wallets\wallet_list.html:91
+msgid "Xarajatlar (Kategoriya)"
+msgstr "Xarajatlar (kategoriya bo'yicha)"
+
+#: .\dashboard\templates\dashboard\index.html:82
+#: .\wallets\templates\wallets\wallet_list.html:97
+msgid "Kirimlar (Oylik)"
+msgstr "Kirimlar (oylik)"
+
+#: .\dashboard\templates\dashboard\index.html:92
+msgid "Oxirgi tranzaksiyalar"
+msgstr "Oxirgi tranzaksiyalar"
+
+#: .\dashboard\templates\dashboard\index.html:93
+msgid "Barchasini ko'rish"
+msgstr "Barchasini ko'rish"
+
+#: .\dashboard\templates\dashboard\index.html:99
+msgid "SANA"
+msgstr "SANA"
+
+#: .\dashboard\templates\dashboard\index.html:100
+msgid "KATEGORIYA"
+msgstr "KATEGORIYA"
+
+#: .\dashboard\templates\dashboard\index.html:101
+msgid "HAMYON"
+msgstr "HAMYON"
+
+#: .\dashboard\templates\dashboard\index.html:102
+msgid "SUMMA"
+msgstr "SUMMA"
+
+#: .\dashboard\templates\dashboard\index.html:103
+msgid "AMALLAR"
+msgstr "AMALLAR"
+
+#: .\dashboard\templates\dashboard\index.html:127
+msgid "Tranzaksiyalar mavjud emas."
+msgstr "Tranzaksiyalar mavjud emas."
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Yan"
+msgstr "Yan"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Feb"
+msgstr "Fev"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Mar"
+msgstr "Mar"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Apr"
+msgstr "Apr"
+
+#: .\dashboard\templates\dashboard\index.html:176
+#: .\venv\Lib\site-packages\django\utils\dates.py:29
+msgid "May"
+msgstr "May"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Iyun"
+msgstr "Iyun"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Iyul"
+msgstr "Iyul"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Avg"
+msgstr "Avg"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Sen"
+msgstr "Sen"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Okt"
+msgstr "Okt"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Noy"
+msgstr "Noy"
+
+#: .\dashboard\templates\dashboard\index.html:176
+msgid "Dek"
+msgstr "Dek"
+
+#: .\dashboard\templates\dashboard\index.html:178
+#: .\wallets\templates\wallets\wallet_list.html:170
+msgid "Kirim"
+msgstr "Kirim"
+
+#: .\dashboard\templates\dashboard\index.html:179
+msgid "Chiqim"
+msgstr "Chiqim"
+
+#: .\support\templates\support\admin_chat.html:4
+#: .\support\templates\support\user_chat.html:4
+msgid "Support Chat"
+msgstr "Yordam chat"
+
+#: .\support\templates\support\admin_chat.html:14
+msgid "Suhbatlar"
+msgstr "Suhbatlar"
+
+#: .\support\templates\support\admin_chat.html:18
+msgid "bilan chat"
+msgstr "bilan chat"
+
+#: .\support\templates\support\admin_chat.html:65
+msgid "Hali xabarlar yo'q. Suhbatni boshlang."
+msgstr "Hali xabarlar yo'q. Suhbatni boshlang."
+
+#: .\support\templates\support\admin_chat.html:75
+msgid "Javob yozing..."
+msgstr "Javob yozing..."
+
+#: .\support\templates\support\admin_chat_detail.html:60
+#: .\support\templates\support\user_chat.html:15
+msgid "Online"
+msgstr "Onlayn"
+
+#: .\support\templates\support\admin_chat_detail.html:73
+msgid "Suhbat hali boshlanmagan"
+msgstr "Suhbat hali boshlanmagan"
+
+#: .\support\templates\support\admin_chat_detail.html:81
+#: .\support\templates\support\user_chat.html:56
+msgid "Xabar yozing..."
+msgstr "Xabar yozing..."
+
+#: .\support\templates\support\admin_conversations.html:4
+msgid "Xabarlar"
+msgstr "Xabarlar"
+
+#: .\support\templates\support\admin_conversations.html:12
+msgid "Kelgan xabarlar"
+msgstr "Kelgan xabarlar"
+
+#: .\support\templates\support\admin_conversations.html:15
+#, python-format
+msgid "%(count)s ta suhbat"
+msgid_plural "%(count)s ta suhbatlar"
+msgstr[0] "%(count)s ta suhbat"
+msgstr[1] "%(count)s ta suhbatlar"
+
+#: .\support\templates\support\admin_conversations.html:22
+msgid "Foydalanuvchini qidirish..."
+msgstr "Foydalanuvchini qidirish..."
+
+#: .\support\templates\support\admin_conversations.html:41
+msgid "So'nggi faollik"
+msgstr "So'nggi faollik"
+
+#: .\support\templates\support\admin_conversations.html:41
+msgid "oldin"
+msgstr "oldin"
+
+#: .\support\templates\support\admin_conversations.html:49
+msgid "yangi"
+msgstr "yangi"
+
+#: .\support\templates\support\admin_conversations.html:52
+msgid "O'qilgan"
+msgstr "O'qilgan"
+
+#: .\support\templates\support\admin_conversations.html:63
+msgid "Hozircha hech qanday xabar yo'q."
+msgstr "Hozircha hech qanday xabar yo'q."
+
+#: .\support\templates\support\admin_conversations.html:64
+msgid "Mijozlar yozganida barcha suhbatlar shu yerda ko'rinadi."
+msgstr "Mijozlar yozganida barcha suhbatlar shu yerda ko'rinadi."
+
+#: .\support\templates\support\send_message_user.html:4
+msgid "Xabar yuborish"
+msgstr "Xabar yuborish"
+
+#: .\support\templates\support\send_message_user.html:14
+msgid "Adminga xabar yuborish"
+msgstr "Adminga xabar yuborish"
+
+#: .\support\templates\support\send_message_user.html:15
+msgid "Savol va takliflaringizni yozib qoldiring"
+msgstr "Savol va takliflaringizni yozib qoldiring"
+
+#: .\support\templates\support\send_message_user.html:24
+msgid "Sizning murojaatingiz"
+msgstr "Sizning murojaatingiz"
+
+#: .\support\templates\support\send_message_user.html:28
+msgid "Xabaringizni bu yerga batafsil yozing..."
+msgstr "Xabaringizni bu yerga batafsil yozing..."
+
+#: .\support\templates\support\send_message_user.html:33
+msgid "Yuborish"
+msgstr "Yuborish"
+
+#: .\support\templates\support\send_message_user.html:36
+msgid "Chatga qaytish"
+msgstr "Chatga qaytish"
+
+#: .\support\templates\support\send_message_user.html:44
+msgid "Adminlarimiz tez orada sizga javob berishadi."
+msgstr "Adminlarimiz tez orada sizga javob berishadi."
+
+#: .\support\templates\support\user_chat.html:13
+msgid "Yordam markazi"
+msgstr "Yordam markazi"
+
+#: .\support\templates\support\user_chat.html:43
+msgid "Savollaringiz bormi? Bizga yozing!"
+msgstr "Savollaringiz bormi? Bizga yozing!"
+
+#: .\support\templates\support\user_chat.html:70
+msgid "Sizning suhbatingiz himoyalangan"
+msgstr "Sizning suhbatingiz himoyalangan"
+
+#: .\templates\admin_panel\categories.html:10
+msgid "Qo'shish"
+msgstr "Qo'shish"
+
+#: .\templates\admin_panel\categories.html:17
+msgid "Nomi"
+msgstr "Nomi"
+
+#: .\templates\admin_panel\categories.html:19
+#: .\templates\admin_panel\users_chat.html:44
+msgid "Amal"
+msgstr "Amal"
+
+#: .\templates\admin_panel\categories.html:62
+msgid "Kirim (+)"
+msgstr "Kirim (+)"
+
+#: .\templates\admin_panel\categories.html:63
+msgid "Chiqim (-)"
+msgstr "Chiqim (-)"
+
+#: .\templates\admin_panel\currency.html:8
+msgid "Valyuta kurslari va monitoring"
+msgstr "Valyuta kurslari va monitoring"
+
+#: .\templates\admin_panel\currency.html:28
+msgid "Yangi kurs"
+msgstr "Yangi kurs"
+
+#: .\templates\admin_panel\currency.html:38
+msgid "Hozirgi o'rnatilgan kurs"
+msgstr "Hozirgi o'rnatilgan kurs"
+
+#: .\templates\admin_panel\currency.html:53
+msgid "Valyutalar topilmadi"
+msgstr "Valyutalar topilmadi"
+
+#: .\templates\admin_panel\users_chat.html:4
+msgid "Mijozlar va Chat"
+msgstr "Mijozlar va chat"
+
+#: .\templates\admin_panel\users_chat.html:12
+msgid "SMS Xabarlar"
+msgstr "SMS xabarlar"
+
+#: .\templates\admin_panel\users_chat.html:27
+msgid "Xabarlar mavjud emas"
+msgstr "Xabarlar mavjud emas"
+
+#: .\templates\admin_panel\users_chat.html:36
+msgid "Tizim foydalanuvchilari"
+msgstr "Tizim foydalanuvchilari"
+
+#: .\templates\admin_panel\users_chat.html:42
+msgid "Telefon raqam"
+msgstr "Telefon raqami"
+
+#: .\templates\admin_panel\users_chat.html:43
+msgid "Ism"
+msgstr "Ism"
+
+#: .\templates\admin_panel\users_chat.html:53
+msgid "Foydalanuvchini ochirishga ishonchingiz komilmi?"
+msgstr "Foydalanuvchini o'chirishga ishonchingiz komilmi?"
+
+#: .\templates\admin_panel\users_chat.html:54
+#: .\wallets\templates\wallets\wallet_list.html:67
+msgid "O'chirish"
+msgstr "O'chirish"
+
+#: .\templates\base.html:72
+msgid "Mijozlar & Chat"
+msgstr "Mijozlar va chat"
+
+#: .\templates\base.html:82
+msgid "Valyuta kursi"
+msgstr "Valyuta kursi"
+
+#: .\templates\base.html:88
+msgid "Hamyonlar"
+msgstr "Hamyonlar"
+
+#: .\templates\base.html:93
+#: .\transactions\templates\transactions\transaction_list.html:4
+msgid "Tranzaksiyalar"
+msgstr "Tranzaksiyalar"
+
+#: .\templates\base.html:98
+msgid "O'tkazmalar"
+msgstr "O'tkazmalar"
+
+#: .\templates\base.html:103
+msgid "Yordam"
+msgstr "Yordam"
+
+#: .\templates\base.html:125
+msgid "Rejimni ozgartirish"
+msgstr "Rejimni o'zgartirish"
+
+#: .\templates\base.html:138
+msgid "Profil"
+msgstr "Profil"
+
+#: .\templates\base.html:141 .\users\templates\users\settings.html:4
+msgid "Sozlamalar"
+msgstr "Sozlamalar"
+
+#: .\templates\base.html:149
+msgid "Chiqish"
+msgstr "Chiqish"
+
+#: .\templates\base.html:157 .\users\templates\users\login.html:4
+#: .\users\templates\users\login.html:63
+msgid "Kirish"
+msgstr "Kirish"
+
+#: .\transactions\templates\transactions\currency_rates.html:4
+msgid "Valyuta kurslari"
+msgstr "Valyuta kurslari"
+
+#: .\transactions\templates\transactions\currency_rates.html:13
+msgid "Kurs o'rnatish"
+msgstr "Kurs o'rnatish"
+
+#: .\transactions\templates\transactions\currency_rates.html:21
+msgid "Qaysi valyutadan"
+msgstr "Qaysi valyutadan"
+
+#: .\transactions\templates\transactions\currency_rates.html:31
+msgid "Qaysi valyutaga"
+msgstr "Qaysi valyutaga"
+
+#: .\transactions\templates\transactions\currency_rates.html:37
+msgid "Kurs qiymati"
+msgstr "Kurs qiymati"
+
+#: .\transactions\templates\transactions\currency_rates.html:57
+msgid "Mavjud kurslar"
+msgstr "Mavjud kurslar"
+
+#: .\transactions\templates\transactions\currency_rates.html:65
+#: .\transactions\templates\transactions\transfer_list.html:65
+msgid "Yo'nalish"
+msgstr "Yo'nalish"
+
+#: .\transactions\templates\transactions\currency_rates.html:66
+msgid "Kurs"
+msgstr "Kurs"
+
+#: .\transactions\templates\transactions\currency_rates.html:67
+msgid "Yangilandi"
+msgstr "Yangilandi"
+
+#: .\transactions\templates\transactions\currency_rates.html:93
+msgid "Kurslar hali o'rnatilmagan"
+msgstr "Kurslar hali o'rnatilmagan"
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:4
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:19
+msgid "Tranzaksiyani o'chirish"
+msgstr "Tranzaksiyani o'chirish"
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:21
+msgid ""
+"Ushbu amalni ortga qaytarib bo'lmaydi. Tranzaksiya o'chirilsa, hamyon "
+"balansi avtomatik ravishda qayta hisoblanadi."
+msgstr ""
+"Ushbu amalni ortga qaytarib bo'lmaydi. Tranzaksiya o'chirilsa, hamyon "
+"balansi avtomatik ravishda qayta hisoblanadi."
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:32
+#: .\transactions\templates\transactions\transaction_list.html:68
+#: .\transactions\templates\transactions\transfer_list.html:66
+msgid "Summa"
+msgstr "Summa"
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:37
+#: .\transactions\templates\transactions\transaction_list.html:64
+#: .\transactions\templates\transactions\transfer_list.html:64
+msgid "Sana"
+msgstr "Sana"
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:46
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:38
+msgid "Tasdiqlayman, o'chirilsin"
+msgstr "Tasdiqlayman, o'chirilsin"
+
+#: .\transactions\templates\transactions\transaction_confirm_delete.html:59
+msgid ""
+"Maslahat: Agar xatolik bo'lsa, o'chirish o'rniga tahrirlashdan "
+"foydalanishingiz mumkin."
+msgstr ""
+"Maslahat: Agar xatolik bo'lsa, o'chirish o'rniga tahrirlashdan "
+"foydalanishingiz mumkin."
+
+#: .\transactions\templates\transactions\transaction_form.html:63
+#: .\users\templates\users\settings.html:41
+msgid "O'zgarishlarni saqlash"
+msgstr "O'zgarishlarni saqlash"
+
+#: .\transactions\templates\transactions\transaction_form.html:66
+msgid "Bekor qilish va qaytish"
+msgstr "Bekor qilish va qaytish"
+
+#: .\transactions\templates\transactions\transaction_form.html:75
+msgid "Barcha ma'lumotlar xavfsiz saqlanadi"
+msgstr "Barcha ma'lumotlar xavfsiz saqlanadi"
+
+#: .\transactions\templates\transactions\transaction_list.html:11
+msgid "Barcha tranzaksiyalar"
+msgstr "Barcha tranzaksiyalar"
+
+#: .\transactions\templates\transactions\transaction_list.html:13
+msgid "Kirim va chiqim operatsiyalari tarixi"
+msgstr "Kirim va chiqim operatsiyalari tarixi"
+
+#: .\transactions\templates\transactions\transaction_list.html:17
+#: .\wallets\templates\wallets\wallet_list.html:130
+msgid "Yangi operatsiya"
+msgstr "Yangi operatsiya"
+
+#: .\transactions\templates\transactions\transaction_list.html:25
+#: .\transactions\templates\transactions\transaction_list.html:66
+msgid "Hamyon"
+msgstr "Hamyon"
+
+#: .\transactions\templates\transactions\transaction_list.html:27
+msgid "Barcha hamyonlar"
+msgstr "Barcha hamyonlar"
+
+#: .\transactions\templates\transactions\transaction_list.html:37
+msgid "Dan"
+msgstr "Dan"
+
+#: .\transactions\templates\transactions\transaction_list.html:43
+msgid "Gacha"
+msgstr "Gacha"
+
+#: .\transactions\templates\transactions\transaction_list.html:50
+msgid "Filtrlash"
+msgstr "Filtrlash"
+
+#: .\transactions\templates\transactions\transaction_list.html:53
+msgid "Tozalash"
+msgstr "Tozalash"
+
+#: .\transactions\templates\transactions\transaction_list.html:69
+#: .\users\templates\users\admin_user_list.html:41
+msgid "Amallar"
+msgstr "Amallar"
+
+#: .\transactions\templates\transactions\transaction_list.html:95
+msgid "KIRIM"
+msgstr "KIRIM"
+
+#: .\transactions\templates\transactions\transaction_list.html:99
+msgid "CHIQIM"
+msgstr "CHIQIM"
+
+#: .\transactions\templates\transactions\transaction_list.html:120
+msgid "Ushbu muddat uchun hech qanday tranzaksiya topilmadi"
+msgstr "Ushbu muddat uchun hech qanday tranzaksiya topilmadi"
+
+#: .\transactions\templates\transactions\transfer_list.html:9
+msgid "O'tkazma qilish"
+msgstr "O'tkazma qilish"
+
+#: .\transactions\templates\transactions\transfer_list.html:15
+msgid "Qaysi hamyondan"
+msgstr "Qaysi hamyondan"
+
+#: .\transactions\templates\transactions\transfer_list.html:17
+#: .\transactions\templates\transactions\transfer_list.html:31
+msgid "Tanlang"
+msgstr "Tanlang"
+
+#: .\transactions\templates\transactions\transfer_list.html:29
+msgid "Qaysi hamyonga"
+msgstr "Qaysi hamyonga"
+
+#: .\transactions\templates\transactions\transfer_list.html:39
+msgid "O'tkazma summasi"
+msgstr "O'tkazma summasi"
+
+#: .\transactions\templates\transactions\transfer_list.html:44
+msgid "Qabul qilinadi:"
+msgstr "Qabul qilinadi:"
+
+#: .\transactions\templates\transactions\transfer_list.html:49
+msgid "O'tkazmani yuborish"
+msgstr "O'tkazmani yuborish"
+
+#: .\transactions\templates\transactions\transfer_list.html:58
+msgid "O'tkazmalar tarixi"
+msgstr "O'tkazmalar tarixi"
+
+#: .\transactions\templates\transactions\transfer_list.html:89
+msgid "Hali o'tkazmalar yo'q"
+msgstr "Hali o'tkazmalar yo'q"
+
+#: .\users\templates\users\admin_user_list.html:4
+msgid "Foydalanuvchilar boshqaruvi"
+msgstr "Foydalanuvchilar boshqaruvi"
+
+#: .\users\templates\users\admin_user_list.html:10
+msgid "Foydalanuvchilar"
+msgstr "Foydalanuvchilar"
+
+#: .\users\templates\users\admin_user_list.html:14
+msgid "ta foydalanuvchi"
+msgstr "ta foydalanuvchi"
+
+#: .\users\templates\users\admin_user_list.html:27
+msgid "Ism yoki telefon orqali qidirish..."
+msgstr "Ism yoki telefon orqali qidirish..."
+
+#: .\users\templates\users\admin_user_list.html:38
+msgid "Foydalanuvchi"
+msgstr "Foydalanuvchi"
+
+#: .\users\templates\users\admin_user_list.html:39
+msgid "Telefon raqami"
+msgstr "Telefon raqami"
+
+#: .\users\templates\users\admin_user_list.html:40
+msgid "Status"
+msgstr "Status"
+
+#: .\users\templates\users\admin_user_list.html:72
+msgid "Admin"
+msgstr "Admin"
+
+#: .\users\templates\users\admin_user_list.html:74
+msgid "Mijoz"
+msgstr "Mijoz"
+
+#: .\users\templates\users\admin_user_list.html:93
+msgid "Ushbu foydalanuvchini ochirishni tasdiqlaysizmi?"
+msgstr "Ushbu foydalanuvchini o'chirishni tasdiqlaysizmi?"
+
+#: .\users\templates\users\admin_user_list.html:105
+msgid "Foydalanuvchilar topilmadi"
+msgstr "Foydalanuvchilar topilmadi"
+
+#: .\users\templates\users\login.html:13
+msgid "Xush kelibsiz"
+msgstr "Xush kelibsiz"
+
+#: .\users\templates\users\login.html:14
+msgid "Davom etish uchun tizimga kiring"
+msgstr "Davom etish uchun tizimga kiring"
+
+#: .\users\templates\users\login.html:70
+msgid "Akkountingiz yo'qmi?"
+msgstr "Akkountingiz yo'qmi?"
+
+#: .\users\templates\users\login.html:72
+msgid "Ro'yxatdan o'ting"
+msgstr "Ro'yxatdan o'ting"
+
+#: .\users\templates\users\login.html:80
+msgid "Xavfsiz ulanish"
+msgstr "Xavfsiz ulanish"
+
+#: .\users\templates\users\register.html:4
+#: .\users\templates\users\register.html:13
+msgid "Ro'yxatdan o'tish"
+msgstr "Ro'yxatdan o'tish"
+
+#: .\users\templates\users\register.html:14
+msgid "O'z moliyaviy nazoratingizni bugun boshlang"
+msgstr "O'z moliyaviy nazoratingizni bugun boshlang"
+
+#: .\users\templates\users\register.html:59
+msgid "Hisob yaratish"
+msgstr "Hisob yaratish"
+
+#: .\users\templates\users\register.html:66
+msgid "Akkountingiz bormi?"
+msgstr "Akkountingiz bormi?"
+
+#: .\users\templates\users\register.html:68
+msgid "Tizimga kiring"
+msgstr "Tizimga kiring"
+
+#: .\users\templates\users\register.html:76
+msgid ""
+"Ro'yxatdan o'tish orqali siz bizning foydalanish shartlarimizga rozilik "
+"bildirasiz."
+msgstr ""
+"Ro'yxatdan o'tish orqali siz bizning foydalanish shartlarimizga rozilik "
+"bildirasiz."
+
+#: .\users\templates\users\settings.html:15
+msgid "Profil sozlamalari"
+msgstr "Profil sozlamalari"
+
+#: .\users\templates\users\settings.html:16
+msgid "Shaxsiy hisob-kitob va interfeys sozlamalari"
+msgstr "Shaxsiy hisob-kitob va interfeys sozlamalari"
+
+#: .\users\templates\users\settings.html:24
+msgid "Asosiy valyuta"
+msgstr "Asosiy valyuta"
+
+#: .\users\templates\users\settings.html:35
+msgid ""
+"Dashboarddagi barcha balanslar avtomatik tarzda shu valyutaga o'giriladi."
+msgstr ""
+"Dashboarddagi barcha balanslar avtomatik tarzda shu valyutaga o'giriladi."
+
+#: .\venv\Lib\site-packages\django\contrib\messages\apps.py:16
+msgid "Messages"
+msgstr "Xabarlar"
+
+#: .\venv\Lib\site-packages\django\contrib\sitemaps\apps.py:8
+msgid "Site Maps"
+msgstr "Sayt xaritasi"
+
+#: .\venv\Lib\site-packages\django\contrib\staticfiles\apps.py:9
+msgid "Static Files"
+msgstr "Statik fayllar"
+
+#: .\venv\Lib\site-packages\django\contrib\syndication\apps.py:7
+msgid "Syndication"
+msgstr "Sindikatsiya"
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:35
+msgid "That page number is not an integer"
+msgstr "Sahifa raqami butun son emas"
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:36
+msgid "That page number is less than 1"
+msgstr "Sahifa raqami 1 dan kichik"
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:37
+msgid "That page contains no results"
+msgstr "Ushbu sahifada natijalar yo'q"
+
+#: .\venv\Lib\site-packages\django\core\validators.py:22
+msgid "Enter a valid value."
+msgstr "To'g'ri qiymat kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:70
+msgid "Enter a valid domain name."
+msgstr "To'g'ri domen nomini kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:153
+#: .\venv\Lib\site-packages\django\forms\fields.py:774
+msgid "Enter a valid URL."
+msgstr "To'g'ri URL kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:200
+msgid "Enter a valid integer."
+msgstr "To'g'ri butun son kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:211
+msgid "Enter a valid email address."
+msgstr "To'g'ri elektron pochta manzilini kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:289
+msgid ""
+"Enter a valid slug consisting of letters, numbers, underscores or hyphens."
+msgstr "Faqat harf, son, ostki chiziq yoki defisdan iborat slug kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:311
+msgid "IPv4"
+msgstr "IPv4"
+
+#: .\venv\Lib\site-packages\django\core\validators.py:320
+#: .\venv\Lib\site-packages\django\utils\ipv6.py:43
+msgid "IPv6"
+msgstr "IPv6"
+
+#: .\venv\Lib\site-packages\django\core\validators.py:375
+msgid "Enter only digits separated by commas."
+msgstr "Faqat vergul bilan ajratilgan raqamlarni kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:416
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Qiymat %(limit_value)s dan kichik yoki teng ekanligiga ishonch hosil qiling."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:425
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Qiymat %(limit_value)s dan katta yoki teng ekanligiga ishonch hosil qiling."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:514
+#: .\venv\Lib\site-packages\django\forms\fields.py:365
+#: .\venv\Lib\site-packages\django\forms\fields.py:404
+msgid "Enter a number."
+msgstr "Raqam kiriting."
+
+#: .\venv\Lib\site-packages\django\core\validators.py:659
+msgid "Null characters are not allowed."
+msgstr "Bo'sh (null) belgilar ruxsat etilmaydi."
+
+#: .\venv\Lib\site-packages\django\db\models\base.py:1633
+#: .\venv\Lib\site-packages\django\forms\models.py:932
+msgid "and"
+msgstr "va"
+
+#: .\venv\Lib\site-packages\django\db\models\base.py:1635
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "Bunday %(field_labels)s ga ega %(model_name)s allaqachon mavjud."
+
+#: .\venv\Lib\site-packages\django\db\models\constraints.py:20
+#, python-format
+msgid "Constraint %(name)s is violated."
+msgstr "%(name)s cheklovi buzildi."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:134
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "%(value)r qiymati noto'g'ri tanlov."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:135
+msgid "This field cannot be null."
+msgstr "Ushbu maydon bo'sh bo'lishi mumkin emas (null)."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:136
+msgid "This field cannot be blank."
+msgstr "Ushbu maydon to'ldirilishi shart."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:137
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "Bunday %(field_label)s ga ega %(model_name)s allaqachon mavjud."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:141
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s maydoni %(date_field_label)s %(lookup_type)s uchun noyob bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:180
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr "Maydon turi: %(field_type)s"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1161
+#, python-format
+msgid "%(value)s value must be either True or False."
+msgstr "%(value)s qiymati True yoki False bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1162
+#, python-format
+msgid "%(value)s value must be either True, False, or None."
+msgstr "%(value)s qiymati True, False yoki None bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1164
+msgid "Boolean (Either True or False)"
+msgstr "Mantiqiy qiymat (True yoki False)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1214
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr "Satr (%(max_length)s belgacha)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1216
+msgid "String (unlimited)"
+msgstr "Satr (cheksiz)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1325
+msgid "Comma-separated integers"
+msgstr "Vergul bilan ajratilgan butun sonlar"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1426
+#, python-format
+msgid ""
+"%(value)s value has an invalid date format. It must be in YYYY-MM-DD format."
+msgstr "%(value)s noto'g'ri sana formatida. U YYYY-MM-DD formatida bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1430
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1565
+#, python-format
+msgid ""
+"%(value)s value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr "%(value)s formati to'g'ri (YYYY-MM-DD), lekin bunday sana mavjud emas."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1434
+msgid "Date (without time)"
+msgstr "Sana (vaqtsiz)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1561
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in YYYY-MM-DD "
+"HH:MM[:ss[.uuuuuu]][TZ] format."
+msgstr "%(value)s formati noto'g'ri. U YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ] formatida bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1569
+#, python-format
+msgid ""
+"%(value)s value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ]) "
+"but it is an invalid date/time."
+msgstr "%(value)s formati to'g'ri, lekin bunday sana/vaqt mavjud emas."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1574
+msgid "Date (with time)"
+msgstr "Sana (vaqt bilan)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1701
+#, python-format
+msgid "%(value)s value must be a decimal number."
+msgstr "%(value)s qiymati o'nlik son bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1703
+msgid "Decimal number"
+msgstr "O'nlik son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1864
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in [DD] "
+"[[HH:]MM:]ss[.uuuuuu] format."
+msgstr "%(value)s formati noto'g'ri. U [DD] [HH:MM:]ss[.uuuuuu] formatida bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1868
+msgid "Duration"
+msgstr "Davomiylik"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1920
+msgid "Email address"
+msgstr "Elektron pochta manzili"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1945
+msgid "File path"
+msgstr "Fayl yo'li"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2023
+#, python-format
+msgid "%(value)s value must be a float."
+msgstr "%(value)s qiymati haqiqiy son (float) bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2025
+msgid "Floating point number"
+msgstr "Suzuvchi nuqtali son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2065
+#, python-format
+msgid "%(value)s value must be an integer."
+msgstr "%(value)s qiymati butun son bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2067
+msgid "Integer"
+msgstr "Butun son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2163
+msgid "Big (8 byte) integer"
+msgstr "Katta butun son (8 bayt)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2180
+msgid "Small integer"
+msgstr "Kichik butun son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2188
+msgid "IPv4 address"
+msgstr "IPv4 manzili"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2219
+msgid "IP address"
+msgstr "IP manzili"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2310
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2311
+#, python-format
+msgid "%(value)s value must be either None, True or False."
+msgstr "%(value)s qiymati None, True yoki False bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2313
+msgid "Boolean (Either True, False or None)"
+msgstr "Mantiqiy qiymat (True, False yoki None)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2364
+msgid "Positive big integer"
+msgstr "Musbat katta butun son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2379
+msgid "Positive integer"
+msgstr "Musbat butun son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2394
+msgid "Positive small integer"
+msgstr "Musbat kichik butun son"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2410
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr "Slug (%(max_length)s belgacha)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2446
+msgid "Text"
+msgstr "Matn"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2526
+#, python-format
+msgid ""
+"%(value)s value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr "%(value)s formati noto'g'ri. U HH:MM[:ss[.uuuuuu]] formatida bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2530
+#, python-format
+msgid ""
+"%(value)s value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr "%(value)s formati to'g'ri, lekin bunday vaqt mavjud emas."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2534
+msgid "Time"
+msgstr "Vaqt"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2642
+msgid "URL"
+msgstr "URL"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2666
+msgid "Raw binary data"
+msgstr "Ishlov berilmagan binar ma'lumotlar"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2731
+#, python-format
+msgid "%(value)s is not a valid UUID."
+msgstr "%(value)s noto'g'ri UUID."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2733
+msgid "Universally unique identifier"
+msgstr "Universal noyob identifikator (UUID)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:244
+msgid "File"
+msgstr "Fayl"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:420
+msgid "Image"
+msgstr "Rasm"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:24
+msgid "A JSON object"
+msgstr "JSON obyekti"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:26
+msgid "Value must be valid JSON."
+msgstr "Qiymat to'g'ri JSON bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:978
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r is not a valid choice."
+msgstr "%(field)s %(value)r bo'lgan %(model)s obyekti noto'g'ri tanlov."
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:981
+msgid "Foreign Key (type determined by related field)"
+msgstr "Tashqi kalit (turi bog'langan maydon orqali aniqlanadi)"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1275
+msgid "One-to-one relationship"
+msgstr "Yakka-yakka (one-to-one) bog'lanish"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1332
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr "%(from)s-%(to)s bog'lanishi"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1334
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr "%(from)s-%(to)s bog'lanishlari"
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1382
+msgid "Many-to-many relationship"
+msgstr "Ko'pga-ko'p (many-to-many) bog'lanish"
+
+#: .\venv\Lib\site-packages\django\forms\boundfield.py:188
+msgid ":?.!"
+msgstr ":?.!"
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:92
+msgid "This field is required."
+msgstr "Ushbu maydon to'ldirilishi shart."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:314
+msgid "Enter a whole number."
+msgstr "Butun son kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:485
+#: .\venv\Lib\site-packages\django\forms\fields.py:1251
+msgid "Enter a valid date."
+msgstr "To'g'ri sana kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:508
+#: .\venv\Lib\site-packages\django\forms\fields.py:1252
+msgid "Enter a valid time."
+msgstr "To'g'ri vaqt kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:535
+msgid "Enter a valid date/time."
+msgstr "To'g'ri sana/vaqt kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:569
+msgid "Enter a valid duration."
+msgstr "To'g'ri davomiylik kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:570
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr "Kunlar soni {min_days} va {max_days} oralig'ida bo'lishi kerak."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:639
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Hech qanday fayl yuborilmadi. Formaning kodlash turini (enctype) tekshiring."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:640
+msgid "No file was submitted."
+msgstr "Hech qanday fayl yuborilmadi."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:641
+msgid "The submitted file is empty."
+msgstr "Yuborilgan fayl bo'sh."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:643
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "Fayl nomi ko'pi bilan %(max)d belgidan iborat bo'lishi kerak (hozir %(length)d)."
+msgstr[1] "Fayl nomi ko'pi bilan %(max)d belgidan iborat bo'lishi kerak (hozir %(length)d)."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:648
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "Iltimos, yoki faylni yuboring yoki 'tozalash' katakchasini belgilang (ikkalasini birga emas)."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:716
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr "To'g'ri rasm yuklang. Siz yuklagan fayl yoki rasm emas, yoki buzilgan."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:872
+#: .\venv\Lib\site-packages\django\forms\fields.py:959
+#: .\venv\Lib\site-packages\django\forms\models.py:1621
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "To'g'ri qiymat tanlang. %(value)s mavjud variantlar qatorida yo'q."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:961
+#: .\venv\Lib\site-packages\django\forms\fields.py:1080
+#: .\venv\Lib\site-packages\django\forms\models.py:1619
+msgid "Enter a list of values."
+msgstr "Qiymatlar ro'yxatini kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1081
+msgid "Enter a complete value."
+msgstr "To'liq qiymatni kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1323
+msgid "Enter a valid UUID."
+msgstr "To'g'ri UUID kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1353
+msgid "Enter a valid JSON."
+msgstr "To'g'ri JSON kiriting."
+
+#: .\venv\Lib\site-packages\django\forms\forms.py:97
+msgid ":"
+msgstr ":"
+
+#: .\venv\Lib\site-packages\django\forms\forms.py:239
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr "(Yashirin maydon %(name)s) %(error)s"
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:61
+#, python-format
+msgid ""
+"ManagementForm data is missing or has been tampered with. Missing fields: "
+"%(field_names)s. You may need to file a bug report if the issue persists."
+msgstr "ManagementForm ma'lumotlari yetishmayapti yoki o'zgartirilgan. Yetishmayotgan maydonlar: %(field_names)s."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:65
+#, python-format
+msgid "Please submit at most %(num)d form."
+msgid_plural "Please submit at most %(num)d forms."
+msgstr[0] "Iltimos, ko'pi bilan %(num)d ta shaklni yuboring."
+msgstr[1] "Iltimos, ko'pi bilan %(num)d ta shakllarni yuboring."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:70
+#, python-format
+msgid "Please submit at least %(num)d form."
+msgid_plural "Please submit at least %(num)d forms."
+msgstr[0] "Iltimos, kamida %(num)d ta shaklni yuboring."
+msgstr[1] "Iltimos, kamida %(num)d ta shakllarni yuboring."
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:484
+#: .\venv\Lib\site-packages\django\forms\formsets.py:491
+msgid "Order"
+msgstr "Tartib"
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:499
+msgid "Delete"
+msgstr "O'chirish"
+
+#: .\venv\Lib\site-packages\django\forms\models.py:925
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr "Iltimos, %(field)s uchun takrorlangan ma'lumotni tuzating."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:930
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr "Iltimos, %(field)s uchun takrorlangan ma'lumotni tuzating (u noyob bo'lishi shart)."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:937
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr "Iltimos, %(field_name)s uchun takrorlangan ma'lumotni tuzating."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:946
+msgid "Please correct the duplicate values below."
+msgstr "Iltimos, quyidagi takrorlangan qiymatlarni tuzating."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1383
+msgid "The inline value did not match the parent instance."
+msgstr "Ichki qiymat asosiy obyektga mos kelmadi."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1474
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "To'g'ri qiymat tanlang. Tanlangan qiymat mavjud emas."
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1623
+#, python-format
+msgid "%(pk)s is not a valid value."
+msgstr "%(pk)s noto'g'ri qiymat."
+
+#: .\venv\Lib\site-packages\django\forms\utils.py:229
+#, python-format
+msgid ""
+"%(datetime)s couldnt be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr "%(datetime)s ushbu vaqt mintaqasida (%(current_timezone)s) aniqlanmadi."
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:528
+msgid "Clear"
+msgstr "Tozalash"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:529
+msgid "Currently"
+msgstr "Hozirgi holat"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:530
+msgid "Change"
+msgstr "O'zgartirish"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:869
+msgid "Unknown"
+msgstr "Noma'lum"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:870
+msgid "Yes"
+msgstr "Ha"
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:871
+msgid "No"
+msgstr "Yo'q"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:34
+msgctxt "Task"
+msgid "Ready"
+msgstr "Tayyor"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:36
+msgctxt "Task"
+msgid "Running"
+msgstr "Bajarilmoqda"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:38
+msgctxt "Task"
+msgid "Failed"
+msgstr "Xatolik"
+
+#: .\venv\Lib\site-packages\django\tasks\base.py:40
+msgctxt "Task"
+msgid "Successful"
+msgstr "Muvaffaqiyatli"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:878
+msgid "yes,no,maybe"
+msgstr "ha,yo'q,ehtimol"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:908
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:925
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] "%(size)d bayt"
+msgstr[1] "%(size)d bayt"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:927
+#, python-format
+msgid "%s KB"
+msgstr "%s KB"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:929
+#, python-format
+msgid "%s MB"
+msgstr "%s MB"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:931
+#, python-format
+msgid "%s GB"
+msgstr "%s GB"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:933
+#, python-format
+msgid "%s TB"
+msgstr "%s TB"
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:935
+#, python-format
+msgid "%s PB"
+msgstr "%s PB"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:74
+msgid "p.m."
+msgstr "t.k."
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:75
+msgid "a.m."
+msgstr "t.y."
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:80
+msgid "PM"
+msgstr "PM"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:81
+msgid "AM"
+msgstr "AM"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:153
+msgid "midnight"
+msgstr "yarim tun"
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:155
+msgid "noon"
+msgstr "tush payti"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:7
+msgid "Monday"
+msgstr "Dushanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:8
+msgid "Tuesday"
+msgstr "Seshanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:9
+msgid "Wednesday"
+msgstr "Chorshanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Thursday"
+msgstr "Payshanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:11
+msgid "Friday"
+msgstr "Juma"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:12
+msgid "Saturday"
+msgstr "Shanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:13
+msgid "Sunday"
+msgstr "Yakshanba"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:16
+msgid "Mon"
+msgstr "Dush"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:17
+msgid "Tue"
+msgstr "Sesh"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:18
+msgid "Wed"
+msgstr "Chor"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "Thu"
+msgstr "Pay"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "Fri"
+msgstr "Jum"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:21
+msgid "Sat"
+msgstr "Shan"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:22
+msgid "Sun"
+msgstr "Yak"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:25
+msgid "January"
+msgstr "Yanvar"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:26
+msgid "February"
+msgstr "Fevral"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:27
+msgid "March"
+msgstr "Mart"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:28
+msgid "April"
+msgstr "Aprel"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:30
+msgid "June"
+msgstr "Iyun"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:31
+msgid "July"
+msgstr "Iyul"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:32
+msgid "August"
+msgstr "Avgust"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:33
+msgid "September"
+msgstr "Sentabr"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:34
+msgid "October"
+msgstr "Oktabr"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:35
+msgid "November"
+msgstr "Noyabr"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:36
+msgid "December"
+msgstr "Dekabr"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:39
+msgid "jan"
+msgstr "yan"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:40
+msgid "feb"
+msgstr "fev"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:41
+msgid "mar"
+msgstr "mar"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:42
+msgid "apr"
+msgstr "apr"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:43
+msgid "may"
+msgstr "may"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:44
+msgid "jun"
+msgstr "iyun"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:45
+msgid "jul"
+msgstr "iyul"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:46
+msgid "aug"
+msgstr "avg"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:47
+msgid "sep"
+msgstr "sen"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:48
+msgid "oct"
+msgstr "okt"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:49
+msgid "nov"
+msgstr "noy"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:50
+msgid "dec"
+msgstr "dek"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:53
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "Yan."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:54
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "Fev."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:55
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "Mart"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:56
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "Aprel"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:57
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "May"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:58
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "Iyun"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:59
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "Iyul"
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:60
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "Avg."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:61
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "Sen."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:62
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "Okt."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:63
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "Noy."
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:64
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "Dek."
+
+#: .\venv\Lib\site-packages\django\utils\ipv6.py:20
+msgid "This is not a valid IPv6 address."
+msgstr "Bu noto'g'ri IPv6 manzili."
+
+#: .\venv\Lib\site-packages\django\utils\text.py:288
+msgid "or"
+msgstr "yoki"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:8
+#, python-format
+msgid "%(num)d year"
+msgid_plural "%(num)d years"
+msgstr[0] "%(num)d yil"
+msgstr[1] "%(num)d yil"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:9
+#, python-format
+msgid "%(num)d month"
+msgid_plural "%(num)d months"
+msgstr[0] "%(num)d oy"
+msgstr[1] "%(num)d oy"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:10
+#, python-format
+msgid "%(num)d week"
+msgid_plural "%(num)d weeks"
+msgstr[0] "%(num)d hafta"
+msgstr[1] "%(num)d hafta"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:11
+#, python-format
+msgid "%(num)d day"
+msgid_plural "%(num)d days"
+msgstr[0] "%(num)d kun"
+msgstr[1] "%(num)d kun"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:12
+#, python-format
+msgid "%(num)d hour"
+msgid_plural "%(num)d hours"
+msgstr[0] "%(num)d soat"
+msgstr[1] "%(num)d soat"
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:13
+#, python-format
+msgid "%(num)d minute"
+msgid_plural "%(num)d minutes"
+msgstr[0] "%(num)d daqiqa"
+msgstr[1] "%(num)d daqiqa"
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:29
+msgid "Forbidden"
+msgstr "Taqiqlangan"
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:30
+msgid "CSRF verification failed. Request aborted."
+msgstr "CSRF tekshiruvi muvaffaqiyatsiz tugadi. So'rov bekor qilindi."
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:4
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:19
+msgid "Hamyonni o'chirish"
+msgstr "Hamyonni o'chirish"
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:21
+msgid ""
+"Siz tanlagan hamyonni butunlay o'chirib tashlamoqchisiz. Ushbu amalni ortga "
+"qaytarib bo'lmaydi."
+msgstr "Siz tanlagan hamyonni butunlay o'chirib tashlamoqchisiz. Ushbu amalni ortga qaytarib bo'lmaydi."
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:29
+msgid ""
+"Diqqat: Ushbu hamyonga tegishli barcha tranzaksiyalar va hisobotlar ham "
+"o'chib ketadi."
+msgstr "Diqqat: Ushbu hamyonga tegishli barcha tranzaksiyalar va hisobotlar ham o'chib ketadi."
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:41
+msgid "Yo'q, bekor qilish"
+msgstr "Yo'q, bekor qilish"
+
+#: .\wallets\templates\wallets\wallet_confirm_delete.html:50
+msgid ""
+"Maslahat: Agar hamyondan foydalanmoqchi bo'lmasangiz, uni shunchaki nomini "
+"o'zgartirishingiz ham mumkin."
+msgstr "Maslahat: Agar hamyondan foydalanmoqchi bo'lmasangiz, uni shunchaki nomini o'zgartirishingiz ham mumkin."
+
+#: .\wallets\templates\wallets\wallet_form.html:5
+#: .\wallets\templates\wallets\wallet_form.html:15
+msgid "Hamyonni tahrirlash"
+msgstr "Hamyonni tahrirlash"
+
+#: .\wallets\templates\wallets\wallet_form.html:17
+msgid "Yangi hamyon yaratish"
+msgstr "Yangi hamyon yaratish"
+
+#: .\wallets\templates\wallets\wallet_form.html:78
+msgid ""
+"Hamyon yaratganingizdan so'ng, unga tranzaksiyalar va o'tkazmalar "
+"biriktirishingiz mumkin."
+msgstr "Hamyon yaratganingizdan so'ng, unga tranzaksiyalar va o'tkazmalarni biriktirishingiz mumkin."
+
+#: .\wallets\templates\wallets\wallet_list.html:4
+msgid "Hamyonlar va Statistika"
+msgstr "Hamyonlar va statistika"
+
+#: .\wallets\templates\wallets\wallet_list.html:15
+msgid "Hamyonlardagi jami mablag'"
+msgstr "Hamyonlardagi jami mablag'"
+
+#: .\wallets\templates\wallets\wallet_list.html:23
+msgid "Barcha hisoblar joriy kurs bo'yicha hisoblandi"
+msgstr "Barcha hisoblar joriy kurs bo'yicha hisoblandi"
+
+#: .\wallets\templates\wallets\wallet_list.html:83
+msgid "Hamyonlar mavjud emas."
+msgstr "Hamyonlar mavjud emas."

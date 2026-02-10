@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Support Chat" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="card-header bg-primary text-white p-3 border-0 d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0 d-flex align-items-center fw-bold">
+                        <i class="bi bi-headset me-2"></i> {% trans "Yordam markazi" %}
+                    </h5>
+                    <span class="badge bg-white text-primary rounded-pill small">{% trans "Online" %}</span>
+                </div>
+
+                <div class="card-body bg-light chat-container" id="chatWindow" style="height: 480px; overflow-y: auto; padding: 25px;">
+                    {% for message in messages %}
+                        {% if message.sender_type == 'user' %}
+                            <div class="d-flex justify-content-end mb-4">
+                                <div class="bg-primary text-white p-3 shadow-sm message-bubble-user" style="max-width: 85%;">
+                                    <p class="mb-1 small">{{ message.text }}</p>
+                                    <small class="text-white-50 d-block text-end" style="font-size: 0.65rem;">
+                                        {{ message.created_at|date:"H:i" }}
+                                    </small>
+                                </div>
+                            </div>
+                        {% else %}
+                            <div class="d-flex justify-content-start mb-4">
+                                <div class="bg-white text-dark p-3 shadow-sm border message-bubble-admin" style="max-width: 85%;">
+                                    <p class="mb-1 small">{{ message.text }}</p>
+                                    <div class="d-flex justify-content-between align-items-center mt-1">
+                                        <small class="text-primary fw-bold" style="font-size: 0.65rem;">Admin</small>
+                                        <small class="text-muted" style="font-size: 0.65rem;">{{ message.created_at|date:"H:i" }}</small>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% empty %}
+                        <div class="text-center mt-5 text-muted opacity-50">
+                            <i class="bi bi-chat-heart fs-1"></i>
+                            <p class="mt-2 small">{% trans "Savollaringiz bormi? Bizga yozing!" %}</p>
+                        </div>
+                    {% endfor %}
+                </div>
+
+                <div class="card-footer bg-white border-top-0 p-3">
+                    <form action="{% url 'support:send_message_user' %}" method="POST" id="chat-form" autocomplete="off">
+                        {% csrf_token %}
+                        <div class="input-group">
+                            <input type="text"
+                                   name="text"
+                                   id="messageInput"
+                                   class="form-control border-0 bg-light rounded-pill px-4 chat-input"
+                                   placeholder="{% trans 'Xabar yozing...' %}"
+                                   required
+                                   autocomplete="off">
+
+                            <button class="btn btn-primary rounded-circle ms-2 shadow-sm d-flex align-items-center justify-content-center"
+                                    type="submit"
+                                    style="width: 45px; height: 45px;">
+                                <i class="bi bi-send-fill"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <p class="text-center text-muted small mt-3">
+                <i class="bi bi-shield-lock me-1"></i> {% trans "Sizning suhbatingiz himoyalangan" %}
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    .rounded-4 { border-radius: 1.25rem !important; }
+    .message-bubble-user { border-radius: 20px 20px 2px 20px; }
+    .message-bubble-admin { border-radius: 20px 20px 20px 2px; }
+
+    .chat-container { scroll-behavior: smooth; background-color: #f8f9fa !important; }
+    .chat-container::-webkit-scrollbar { width: 4px; }
+    .chat-container::-webkit-scrollbar-thumb { background: #cbd5e0; border-radius: 10px; }
+
+    /* Dark Mode */
+    [data-bs-theme="dark"] .chat-container { background-color: #121212 !important; }
+    [data-bs-theme="dark"] .message-bubble-admin { background-color: #2d2d2d !important; border-color: #444 !important; color: white !important; }
+    [data-bs-theme="dark"] .bg-white { background-color: #1f1f1f !important; }
+    [data-bs-theme="dark"] .chat-input { background-color: #2d2d2d !important; color: white !important; }
+</style>
+
+<script>
+    const chatWindow = document.getElementById('chatWindow');
+    chatWindow.scrollTop = chatWindow.scrollHeight;
+
+    // Inputni blokdan chiqarish va fokus
+    document.addEventListener("DOMContentLoaded", function() {
+        const messageInput = document.getElementById('messageInput');
+        if (messageInput) {
+            messageInput.removeAttribute('readonly');
+            messageInput.focus();
+        }
+    });
+</script>
+{% endblock %}

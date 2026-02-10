@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Kirish" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center" style="min-height: 75vh;">
+    <div class="col-md-6 col-lg-5 col-xl-4">
+        <div class="text-center mb-4 animate__animated animate__fadeInDown">
+            <div class="bg-primary d-inline-block p-3 rounded-circle shadow-sm mb-3">
+                <i class="bi bi-shield-lock-fill text-white fs-2"></i>
+            </div>
+            <h3 class="fw-bold text-dark dark-text-white">{% trans "Xush kelibsiz" %}</h3>
+            <p class="text-muted small">{% trans "Davom etish uchun tizimga kiring" %}</p>
+        </div>
+
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+            <div class="card-body p-4 p-md-5">
+                <form method="post" autocomplete="off" id="loginForm">
+                    {% csrf_token %}
+
+                    {# Brauzerlarni aldash uchun yashirin maydonlar #}
+                    <input type="text" style="display:none;" name="fake_username"/>
+                    <input type="password" style="display:none;" name="fake_password"/>
+
+                    {% if form.non_field_errors %}
+                        <div class="alert alert-danger py-2 small rounded-3 border-0 shadow-sm mb-4 animate__animated animate__shakeX">
+                            {% for error in form.non_field_errors %}
+                                <i class="bi bi-exclamation-circle me-1"></i> {{ error }}
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+
+                    {% for field in form %}
+                        <div class="mb-4">
+                            <label for="{{ field.id_for_label }}" class="form-label fw-bold text-secondary small text-uppercase tracking-wider">
+                                {{ field.label }}
+                            </label>
+
+                            <div class="input-group custom-login-group">
+                                <span class="input-group-text bg-light border-0">
+                                    {% if field.name == 'username' or field.name == 'phone_number' %}
+                                        <i class="bi bi-person text-muted"></i>
+                                    {% else %}
+                                        <i class="bi bi-key text-muted"></i>
+                                    {% endif %}
+                                </span>
+                                {{ field }}
+                            </div>
+
+                            {% if field.errors %}
+                                {% for error in field.errors %}
+                                    <div class="text-danger mt-1 animate__animated animate__fadeIn" style="font-size: 0.75rem;">
+                                        <i class="bi bi-info-circle me-1"></i> {{ error }}
+                                    </div>
+                                {% endfor %}
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+
+                    <div class="d-grid gap-2 mt-4">
+                        <button type="submit" class="btn btn-primary btn-lg w-100 py-3 rounded-3 shadow-sm fw-bold">
+                            <i class="bi bi-box-arrow-in-right me-2"></i> {% trans "Kirish" %}
+                        </button>
+                    </div>
+                </form>
+
+                <div class="text-center mt-5 pt-3 border-top">
+                    <p class="text-muted small mb-0">
+                        {% trans "Akkountingiz yo'qmi?" %}
+                        <a href="{% url 'users:register' %}" class="text-primary fw-bold text-decoration-none">
+                            {% trans "Ro'yxatdan o'ting" %}
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <p class="text-center text-muted small mt-4 opacity-75">
+            <i class="bi bi-lock me-1"></i> {% trans "Xavfsiz ulanish" %} | &copy; 2026
+        </p>
+    </div>
+</div>
+
+<style>
+    /* Login sahifasi uchun maxsus dizayn */
+    .custom-login-group .form-control {
+        background-color: #f8f9fa !important;
+        border: 2px solid #f8f9fa !important;
+        padding: 12px 15px !important;
+        border-radius: 0 10px 10px 0 !important;
+        font-weight: 500;
+        transition: all 0.3s;
+    }
+
+    .custom-login-group .input-group-text {
+        border-radius: 10px 0 0 10px !important;
+        padding-left: 1.2rem;
+    }
+
+    .custom-login-group .form-control:focus {
+        background-color: #fff !important;
+        border-color: rgba(13, 110, 253, 0.5) !important;
+        box-shadow: none !important;
+    }
+
+    /* Dark Mode moslashuvi */
+    [data-bs-theme="dark"] .custom-login-group .form-control,
+    [data-bs-theme="dark"] .custom-login-group .input-group-text {
+        background-color: #2b2b2b !important;
+        border-color: #2b2b2b !important;
+        color: white !important;
+    }
+
+    [data-bs-theme="dark"] .dark-text-white { color: #fff !important; }
+
+    /* Autofill muammosini hal qilish */
+    input:-webkit-autofill {
+        -webkit-box-shadow: 0 0 0px 1000px #f8f9fa inset !important;
+        -webkit-text-fill-color: #212529 !important;
+    }
+
+    [data-bs-theme="dark"] input:-webkit-autofill {
+        -webkit-box-shadow: 0 0 0px 1000px #2b2b2b inset !important;
+        -webkit-text-fill-color: #fff !important;
+    }
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const inputs = document.querySelectorAll('#loginForm input:not([type="hidden"])');
+
+        inputs.forEach(input => {
+            // Klass qo'shish
+            input.classList.add('form-control');
+
+            // Brauzer avto-to'ldirishini boshqarish
+            input.setAttribute('readonly', 'readonly');
+
+            // Fokus bo'lgandagina yozishga ruxsat berish
+            input.addEventListener('focus', function() {
+                this.removeAttribute('readonly');
+            });
+
+            // Hover bo'lganda ham tayyorlab qo'yish
+            input.addEventListener('mouseover', function() {
+                this.removeAttribute('readonly');
+            });
+        });
+    });
+</script>
+{% endblock %}

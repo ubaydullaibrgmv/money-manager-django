@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Kategoriya" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card shadow-lg border-0">
+            <div class="card-body p-4">
+                <div class="text-center mb-4">
+                    <i class="bi bi-tag-fill fs-1 text-success"></i>
+                    <h3 class="fw-bold">{% trans "Yangi kategoriya yaratish" %}</h3>
+                    <p class="text-muted small">{% trans "Barcha maydonlarni to'ldirishingizni so'raymiz" %}</p>
+                </div>
+
+                <form method="post" novalidate>
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="bi bi-info-circle me-1"></i> {% trans "Nomi (O'zbekcha)" %}
+                        </label>
+                        {{ form.name_uz }}
+                        {% if form.name_uz.errors %}
+                            <div class="text-danger small">{{ form.name_uz.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="bi bi-info-circle me-1"></i> {% trans "Nomi (Inglizcha)" %}
+                        </label>
+                        {{ form.name_en }}
+                        {% if form.name_en.errors %}
+                            <div class="text-danger small">{{ form.name_en.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            <i class="bi bi-info-circle me-1"></i> {% trans "Nomi (Ruscha)" %}
+                        </label>
+                        {{ form.name_ru }}
+                        {% if form.name_ru.errors %}
+                            <div class="text-danger small">{{ form.name_ru.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">
+                            <i class="bi bi-layers me-1"></i> {% trans "Turi" %}
+                        </label>
+                        {{ form.type }}
+                        {% if form.type.errors %}
+                            <div class="text-danger small">{{ form.type.errors }}</div>
+                        {% endif %}
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success btn-lg shadow-sm">
+                            <i class="bi bi-check2-circle me-1"></i> {% trans "Saqlash" %}
+                        </button>
+                        <a href="{% url 'categories:list' %}" class="btn btn-link text-muted btn-sm">
+                            {% trans "Orqaga qaytish" %}
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

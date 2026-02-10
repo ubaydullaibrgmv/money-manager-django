@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}
+    {% if object %} {% trans "Hamyonni tahrirlash" %} {% else %} {% trans "Yangi hamyon" %} {% endif %} | Money Manager
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-8 col-lg-6 col-xl-5">
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+            <div class="card-header {% if object %}bg-warning{% else %}bg-primary text-white{% endif %} py-4 border-0">
+                <h4 class="mb-0 text-center fw-bold text-uppercase tracking-wider">
+                    {% if object %}
+                        <i class="bi bi-pencil-square me-2"></i>{% trans "Hamyonni tahrirlash" %}
+                    {% else %}
+                        <i class="bi bi-plus-circle me-2 text-white"></i>{% trans "Yangi hamyon yaratish" %}
+                    {% endif %}
+                </h4>
+            </div>
+
+            <div class="card-body p-4 p-md-5">
+                <form method="post" id="walletForm" novalidate>
+                    {% csrf_token %}
+
+                    {% for field in form %}
+                        <div class="mb-4">
+                            <label for="{{ field.id_for_label }}" class="form-label small fw-bold text-secondary text-uppercase mb-2">
+                                {{ field.label }}
+                            </label>
+
+                            <div class="input-group custom-wallet-input">
+                                <span class="input-group-text border-0 bg-light">
+                                    {% if field.name == 'name' %}
+                                        <i class="bi bi-card-text"></i>
+                                    {% elif field.name == 'balance' %}
+                                        <i class="bi bi-cash-stack"></i>
+                                    {% elif field.name == 'currency' %}
+                                        <i class="bi bi-currency-exchange"></i>
+                                    {% else %}
+                                        <i class="bi bi-wallet2"></i>
+                                    {% endif %}
+                                </span>
+                                {{ field }}
+                            </div>
+
+                            {% if field.help_text %}
+                                <div class="form-text mt-2 text-muted small fst-italic">
+                                    <i class="bi bi-info-circle me-1"></i>{{ field.help_text }}
+                                </div>
+                            {% endif %}
+
+                            {% for error in field.errors %}
+                                <div class="text-danger small mt-2 animate__animated animate__fadeIn">
+                                    <i class="bi bi-exclamation-circle me-1"></i>{{ error }}
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endfor %}
+
+                    <div class="row g-3 mt-4">
+                        <div class="col-6">
+                            <a href="{% url 'wallets:list' %}" class="btn btn-outline-light text-muted border w-100 py-3 rounded-3 fw-bold">
+                                {% trans "Bekor qilish" %}
+                            </a>
+                        </div>
+                        <div class="col-6">
+                            <button type="submit" class="btn btn-primary w-100 py-3 rounded-3 fw-bold shadow-sm">
+                                <i class="bi bi-check-lg me-1"></i> {% trans "Saqlash" %}
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <p class="text-center mt-4 text-muted small px-3">
+            {% trans "Hamyon yaratganingizdan so'ng, unga tranzaksiyalar va o'tkazmalar biriktirishingiz mumkin." %}
+        </p>
+    </div>
+</div>
+
+<style>
+    /* Maxsus input dizayni */
+    .custom-wallet-input .form-control,
+    .custom-wallet-input .form-select {
+        background-color: #f8f9fa !important;
+        border: 2px solid #f8f9fa !important;
+        padding: 12px 15px !important;
+        font-weight: 500;
+        transition: all 0.3s;
+    }
+
+    .custom-wallet-input .input-group-text {
+        border: 2px solid #f8f9fa !important;
+        border-right: none !important;
+        color: #6c757d;
+        padding-left: 1.2rem;
+    }
+
+    .custom-wallet-input .form-control:focus,
+    .custom-wallet-input .form-select:focus {
+        background-color: #fff !important;
+        border-color: rgba(13, 110, 253, 0.5) !important;
+        box-shadow: none !important;
+    }
+
+    /* Dark mode uchun */
+    [data-bs-theme="dark"] .custom-wallet-input .form-control,
+    [data-bs-theme="dark"] .custom-wallet-input .form-select,
+    [data-bs-theme="dark"] .custom-wallet-input .input-group-text {
+        background-color: #2b2b2b !important;
+        border-color: #2b2b2b !important;
+        color: #fff !important;
+    }
+</style>
+
+<script>
+    // Dinamik ravishda Bootstrap klasslarini qo'shish
+    document.addEventListener("DOMContentLoaded", function() {
+        const inputs = document.querySelectorAll('#walletForm input, #walletForm select');
+        inputs.forEach(input => {
+            if (!input.classList.contains('form-control') && !input.classList.contains('form-select')) {
+                input.classList.add(input.tagName.toLowerCase() === 'select' ? 'form-select' : 'form-control');
+            }
+        });
+    });
+</script>
+{% endblock %}

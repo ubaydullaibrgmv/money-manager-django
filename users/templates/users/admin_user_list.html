@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Foydalanuvchilar boshqaruvi" %} | Money Manager{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold mb-0">
+            <i class="bi bi-people-fill text-primary me-2"></i>{% trans "Foydalanuvchilar" %}
+        </h2>
+        <div class="text-end">
+            <span class="badge bg-primary rounded-pill px-3 py-2 shadow-sm">
+                {{ users.count }} {% trans "ta foydalanuvchi" %}
+            </span>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+        <div class="card-header bg-white dark-bg-card border-bottom py-3">
+            <form method="get" class="row g-2 align-items-center">
+                <div class="col-md-4">
+                    <div class="input-group input-group-sm border rounded-pill px-2">
+                        <span class="input-group-text bg-transparent border-0"><i class="bi bi-search text-muted"></i></span>
+                        <input type="text" name="search" class="form-control border-0 shadow-none bg-transparent"
+                               value="{{ request.GET.search|default:'' }}"
+                               placeholder="{% trans 'Ism yoki telefon orqali qidirish...' %}">
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="bg-light dark-bg-subtle">
+                        <tr>
+                            <th class="ps-4 py-3 text-muted small text-uppercase">{% trans "Foydalanuvchi" %}</th>
+                            <th class="text-muted small text-uppercase">{% trans "Telefon raqami" %}</th>
+                            <th class="text-muted small text-uppercase">{% trans "Status" %}</th>
+                            <th class="pe-4 text-muted small text-uppercase text-end">{% trans "Amallar" %}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for user_obj in users %}
+                        <tr>
+                            <td class="ps-4 py-3">
+                                <div class="d-flex align-items-center">
+                                    <div class="bg-primary bg-opacity-10 text-primary rounded-circle me-3 d-flex align-items-center justify-content-center fw-bold"
+                                         style="width: 40px; height: 40px;">
+                                        {% if user_obj.first_name %}
+                                            {{ user_obj.first_name|slice:":1"|upper }}
+                                        {% else %}
+                                            <i class="bi bi-person"></i>
+                                        {% endif %}
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark dark-text-white">
+                                            {{ user_obj.get_full_name|default:user_obj.phone_number }}
+                                        </div>
+                                        <div class="small text-muted">ID: #{{ user_obj.id }}</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <a href="tel:{{ user_obj.phone_number }}" class="text-decoration-none text-dark dark-text-white fw-medium">
+                                    <i class="bi bi-telephone me-1 text-muted"></i> {{ user_obj.phone_number }}
+                                </a>
+                            </td>
+                            <td>
+                                {% if user_obj.is_staff %}
+                                    <span class="badge bg-warning text-dark small fw-normal">{% trans "Admin" %}</span>
+                                {% else %}
+                                    <span class="badge bg-light text-muted border small fw-normal">{% trans "Mijoz" %}</span>
+                                {% endif %}
+                            </td>
+                            <td class="pe-4 text-end">
+                                <div class="btn-group">
+                                    {% if user_obj.conversation %}
+                                        <a href="{% url 'support:admin_chat_detail' user_obj.conversation.id %}"
+                                           class="btn btn-sm btn-outline-primary rounded-pill px-3 me-2 shadow-sm">
+                                            <i class="bi bi-chat-dots-fill"></i>
+                                        </a>
+                                    {% else %}
+                                        <a href="{% url 'support:admin_conversations' %}"
+                                           class="btn btn-sm btn-outline-secondary rounded-pill px-3 me-2">
+                                            <i class="bi bi-chat-dots"></i>
+                                        </a>
+                                    {% endif %}
+
+                                    <a href="{% url 'users:delete' user_obj.pk %}"
+                                       class="btn btn-sm btn-outline-danger rounded-pill px-3 shadow-sm"
+                                       onclick="return confirm('{% trans "Ushbu foydalanuvchini oʻchirishni tasdiqlaysizmi?" %}')">
+                                        <i class="bi bi-trash3"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        {% empty %}
+                        <tr>
+                            <td colspan="4" class="text-center py-5">
+                                <div class="mb-3">
+                                    <i class="bi bi-people text-muted opacity-25" style="font-size: 4rem;"></i>
+                                </div>
+                                <h5 class="text-muted">{% trans "Foydalanuvchilar topilmadi" %}</h5>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

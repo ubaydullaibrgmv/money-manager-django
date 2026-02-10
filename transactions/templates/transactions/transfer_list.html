@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block content %}
+<div class="container-fluid py-4">
+    <div class="row">
+        <div class="col-lg-4 mb-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 sticky-top" style="top: 100px;">
+                <h4 class="fw-bold mb-4"><i class="bi bi-send-plus text-primary me-2"></i>{% trans "O'tkazma qilish" %}</h4>
+
+                <form method="post">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold text-muted text-uppercase">{% trans "Qaysi hamyondan" %}</label>
+                        <select name="from_wallet" id="from_wallet" class="form-select rounded-3 border-0 bg-body-tertiary p-3 shadow-none" required>
+                            <option value="">{% trans "Tanlang" %}...</option>
+                            {% for w in wallets %}
+                                <option value="{{ w.id }}" data-currency="{{ w.currency }}">{{ w.name }} ({{ w.balance }} {{ w.currency }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="text-center my-2">
+                        <i class="bi bi-arrow-down text-primary opacity-50 fs-4"></i>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold text-muted text-uppercase">{% trans "Qaysi hamyonga" %}</label>
+                        <select name="to_wallet" id="to_wallet" class="form-select rounded-3 border-0 bg-body-tertiary p-3 shadow-none" required>
+                            <option value="">{% trans "Tanlang" %}...</option>
+                            {% for w in wallets %}
+                                <option value="{{ w.id }}" data-currency="{{ w.currency }}">{{ w.name }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label small fw-bold text-muted text-uppercase">{% trans "O'tkazma summasi" %}</label>
+                        <div class="input-group">
+                            <input type="number" step="0.01" name="amount_sent" id="amount_sent" class="form-control rounded-3 border-0 bg-body-tertiary p-3 shadow-none" placeholder="0.00" required>
+                        </div>
+                        <div id="exchange_info" class="mt-2 small text-primary fw-medium" style="display:none;">
+                            {% trans "Qabul qilinadi:" %} <span id="received_amount">0</span> <span id="target_currency"></span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill py-3 fw-bold shadow">
+                        {% trans "O'tkazmani yuborish" %} <i class="bi bi-chevron-right ms-2"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="card-header bg-transparent border-0 p-4">
+                    <h5 class="fw-bold mb-0">{% trans "O'tkazmalar tarixi" %}</h5>
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="bg-body-secondary text-muted small text-uppercase">
+                            <tr>
+                                <th class="ps-4">{% trans "Sana" %}</th>
+                                <th>{% trans "Yo'nalish" %}</th>
+                                <th class="text-end pe-4">{% trans "Summa" %}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for transfer in transfers %}
+                            <tr>
+                                <td class="ps-4">
+                                    <div class="fw-semibold">{{ transfer.date|date:"d.m.Y" }}</div>
+                                    <small class="text-muted">{{ transfer.date|time:"H:i" }}</small>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="badge bg-danger bg-opacity-10 text-danger px-3">{{ transfer.from_wallet.name }}</span>
+                                        <i class="bi bi-arrow-right text-muted"></i>
+                                        <span class="badge bg-success bg-opacity-10 text-success px-3">{{ transfer.to_wallet.name }}</span>
+                                    </div>
+                                </td>
+                                <td class="text-end pe-4">
+                                    <div class="fw-bold text-dark">-{{ transfer.amount_sent }} {{ transfer.from_wallet.currency }}</div>
+                                    <div class="small text-muted">+{{ transfer.amount_received }} {{ transfer.to_wallet.currency }}</div>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr><td colspan="3" class="text-center py-5 text-muted">{% trans "Hali o'tkazmalar yo'q" %}</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const rates = {{ rates_json|safe }};
+    const amountInput = document.getElementById('amount_sent');
+    const fromSelect = document.getElementById('from_wallet');
+    const toSelect = document.getElementById('to_wallet');
+    const infoDiv = document.getElementById('exchange_info');
+
+    function calculate() {
+        const fromW = fromSelect.options[fromSelect.selectedIndex];
+        const toW = toSelect.options[toSelect.selectedIndex];
+        const amount = parseFloat(amountInput.value);
+
+        if (fromW.value && toW.value && amount > 0) {
+            const fromCurr = fromW.getAttribute('data-currency');
+            const toCurr = toW.getAttribute('data-currency');
+
+            let rate = 1.0;
+            if (fromCurr !== toCurr) {
+                const rateObj = rates.find(r => r.from_currency === fromCurr && r.to_currency === toCurr);
+                rate = rateObj ? rateObj.rate : 1.0;
+            }
+
+            document.getElementById('received_amount').innerText = (amount * rate).toFixed(2);
+            document.getElementById('target_currency').innerText = toCurr;
+            infoDiv.style.display = 'block';
+        } else {
+            infoDiv.style.display = 'none';
+        }
+    }
+
+    amountInput.addEventListener('input', calculate);
+    fromSelect.addEventListener('change', calculate);
+    toSelect.addEventListener('change', calculate);
+</script>
+{% endblock %}

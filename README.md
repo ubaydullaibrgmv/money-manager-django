@@ -13,7 +13,7 @@ Money Manager — bu foydalanuvchilarga o'z daromadlari va xarajatlarini kuzatib
 * **Ko'p valyutalilik:** Turli valyutalarda hamyonlar ochish va kurslar bo'yicha hisoblash.
 * **Tranzaksiyalar:** Kirim va chiqim amallarini toifalarga bo'lib saqlash.
 * **Kategoriyalar:** Xarajatlarni tahlil qilish uchun moslashuvchan kategoriyalar tizimi.
-* **Ko'p tilli interfeys:** I18n yordamida bir nechta tillarni qo'llab-quvvatlash (UZ, EN).
+* **Ko'p tilli interfeys:** I18n yordamida bir nechta tillarni qo'llab-quvvatlash (UZ, EN, RU).
 
 ## 🚀 Texnologiyalar
 

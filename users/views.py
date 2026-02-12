@@ -14,7 +14,7 @@ def profile_settings(request):
             request.user.preferred_currency = new_currency
             request.user.save()
             messages.success(request, "Sozlamalar saqlandi!")
-            return redirect('dashboard:index')
+            return redirect('wallets:list')
 
     return render(request, 'users/settings.html')
 

@@ -28,3 +28,8 @@ Money Manager — bu foydalanuvchilarga o'z daromadlari va xarajatlarini kuzatib
    ```bash
    git clone [https://github.com/foydalanuvchi_nomi/money-manager.git](https://github.com/foydalanuvchi_nomi/money-manager.git)
    cd money-manager
+
+
+* **Admin Profili**
+* **phone_number:+998971117474**
+* **password:111**

@@ -45,5 +45,3 @@ class TransactionForm(forms.ModelForm):
                     f"Hamyonda mablag' yetarli emas! Mavjud balans: {current_balance}"
                 )
         return cleaned_data
-
-
